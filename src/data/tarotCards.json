@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "majeur-00-le-fou",
+    "arcana": "majeur",
+    "suit": null,
+    "number": 0,
+    "roman": "0",
+    "rank": null,
+    "name": "Le Fou",
+    "subtitle": "Un bond dans l'inconnu",
+    "keywords": ["Aventurier", "Exploration", "Enfant intérieur", "Éveil", "Innocence"],
+    "upright": [
+      "Cette carte peut figurer une personne naïve mais dotée d'une certaine sagesse, ou encore l'enfant intérieur – la partie de vous-même qui fonce vers de nouvelles expériences sans se laisser décourager par la peur ou l'échec. Ce personnage, qui incarne à la fois simplicité et perspicacité, est présent dans de nombreux mythes et récits : par exemple Raymond dans le film Rain Man, « l'esprit du débutant » souvent évoqué dans la méditation, ou encore le bouffon de la cour. Le Fou est une carte passionnante : il peut représenter le début d'une aventure exaltante ou d'un nouveau voyage spirituel. Il nous dit d'écouter notre cœur et de suivre nos rêves. Pourtant, ce n'est pas une carte pleinement positive. Lorsque nous voyageons en territoire inconnu, nous ne sommes pas certains de ce que nous allons découvrir. Il existe un risque que vous commettiez une erreur et que vous regrettiez vos actions, mais le risque est ce qui fait vivre plutôt que simplement exister."
+    ],
+    "reversed": "L'optimisme est une chose, l'imprudence en est une autre. Le Fou renversé dénote une attitude irresponsable et un manque d'attention potentiellement destructeurs. Réfléchissez-y.",
+    "page": 25
+  },
+  {
+    "id": "majeur-01-le-magicien",
+    "arcana": "majeur",
+    "suit": null,
+    "number": 1,
+    "roman": "I",
+    "rank": null,
+    "name": "Le Magicien",
+    "subtitle": "Tirer profit de la situation",
+    "keywords": ["Conscience de soi", "Émancipation", "Guide", "Changement", "Aptitude"],
+    "upright": [
+      "Dans un tirage, le Magicien est synonyme de confiance en soi et de maîtrise ; il a le pouvoir de faire bouger les choses. Il nous rappelle que nous sommes aux commandes de notre vie et que nous sommes capable d'obtenir ce que nous voulons. Dans le tarot, il prend le numéro un, le Fou se voyant attribuer le zéro. Le Magicien est l'une des figures les plus puissantes du jeu. On le représente généralement avec une coupe à la main et de multiples objets posés sur la table devant lui. Ceux-ci symbolisent les opportunités que nous offre la vie, les nombreuses directions que nous pouvons emprunter. C'est comme s'ils avaient été sortis du sac que porte le Fou pour être manipulés par une personne dotée de l'intelligence nécessaire pour les utiliser. Un personnage influent va peut-être apparaître dans la vie du consultant pour l'aider à améliorer les choses, ou bien celui-ci va connaître une évolution importante dans sa carrière."
+    ],
+    "reversed": "Le pouvoir peut être mal orienté : réfléchissez à vos motivations avant d'essayer de provoquer un changement ou de manipuler les événements. La fin ne justifie pas toujours les moyens. Méfiez-vous d'une personne trop charmante ou envoûtante, elle pourrait ne pas être digne de confiance.",
+    "page": 25
+  },
+  {
+    "id": "majeur-02-la-grande-pretresse",
+    "arcana": "majeur",
+    "suit": null,
+    "number": 2,
+    "roman": "II",
+    "rank": null,
+    "name": "La Grande Prêtresse",
+    "subtitle": "Inspiration, intuition et secrets",
+    "keywords": ["Prescience", "Perception", "Découverte de la vérité", "Voix intérieure", "Silence"],
+    "upright": [
+      "La Grande Prêtresse symbolise la dignité, l'apprentissage et la sagesse. Il s'agit d'une personne très intuitive et capable de deviner des vérités cachées, qui incarne le pouvoir subtil du féminin. Dans un tirage, cette lame peut représenter une révélation psychique survenue dans un rêve, la sensation d'un pouvoir supérieur dans votre vie ou un travail intense sur votre spiritualité. Cela peut signifier que l'objectif de votre vie est illuminé d'une compréhension nouvelle ou le sera bientôt.",
+      "Cette carte dégage une énergie tranquille suggérant de vous retirer du monde quelque temps pour trouver votre voix intérieure. La Grande Prêtresse est une force passive et réactive plutôt que dynamique ; elle vous apprend qu'il est parfois préférable de s'asseoir, d'observer et d'attendre que la voix intérieure s'exprime pour réagir aux événements, plutôt que d'essayer de les contrôler."
+    ],
+    "reversed": "Elle signifie que vous refusez d'écouter votre intuition. Trop d'indépendance et d'isolement prolongé peuvent mener à l'égoïsme et à des difficultés relationnelles.",
+    "page": 27
+  },
+  {
+    "id": "majeur-03-l-imperatrice",
+    "arcana": "majeur",
+    "suit": null,
+    "number": 3,
+    "roman": "III",
+    "rank": null,
+    "name": "L'Impératrice",
+    "subtitle": "L'abondance matérielle",
+    "keywords": ["Générosité", "Accueil", "Prospérité", "Sécurité", "Confort"],
+    "upright": [
+      "L'Impératrice se consacre aux questions terrestres et aux plaisirs sensuels. Elle incarne l'abondance, la fertilité et l'attention portée aux autres.",
+      "L'Impératrice est là pour vous rappeler que vous êtes un être physique soumis à des besoins matériels. Son apparence suggère que vous êtes inondé de bénédictions matérielles et que vous vous sentez à l'aise et satisfait – l'Impératrice est la Terre nourricière qui donne la vie et offre la subsistance. Les entreprises peuvent générer de la richesse, et les efforts passés sont récompensés : vous récoltez ce que vous avez semé. Votre potentiel créatif peut être nourri et, si vous êtes en mauvaise santé, l'Impératrice vous donnera un regain de vigueur. En tant que figure maternelle, elle porte un regard tendre sur la vie de famille : un mariage, une grossesse ou une naissance peuvent être imminents."
+    ],
+    "reversed": "Les mères peuvent être obsédées par les besoins des autres. Vous vous comportez peut-être de manière suffocante envers un proche, ou vous négligez vos propres besoins. Des problèmes de fertilité sont possibles.",
+    "page": 27
+  },
+  {
+    "id": "majeur-04-l-empereur",
+    "arcana": "majeur",
+    "suit": null,
+    "number": 4,
+    "roman": "IV",
+    "rank": null,
+    "name": "L'Empereur",
+    "subtitle": "Le principe paternel, la tête avant le cœur",
+    "keywords": ["Force", "Volonté", "Façonner le monde", "Autorité", "Affirmation de soi"],
+    "upright": [
+      "L'Empereur est un leader, un pourvoyeur ou un gendarme. Lorsqu'il fait son apparition, cela peut signifier qu'un homme plus âgé est entré dans votre vie, en tant que mentor ou figure paternelle, voire en tant que partenaire potentiel. Ou encore, il se peut que vous ayez besoin d'accéder à cette dimension de vous-même et d'appliquer une approche méthodique au problème qui se pose ; que vous cherchiez un nouvel emploi ou que vous affrontiez des difficultés dans une relation, cette carte suggère qu'un plan structuré, réalisé étape par étape, sera plus efficace qu'une réaction émotionnelle et dispersée. Même le progrès spirituel doit comporter de l'autodiscipline et de la régularité, nous affirme l'Empereur."
+    ],
+    "reversed": "L'Empereur inversé évoque un individu tyrannique ou dominateur, une importance excessive accordée au pouvoir ou une étroitesse d'esprit ; il vous faut peut-être vous ouvrir aux idées des autres.",
+    "page": 29
+  },
+  {
+    "id": "majeur-05-le-pape",
+    "arcana": "majeur",
+    "suit": null,
+    "number": 5,
+    "roman": "V",
+    "rank": null,
+    "name": "Le Pape",
+    "subtitle": "Philosophe et guide spirituel",
+    "keywords": ["Institution", "Tradition", "Respect", "Moralité"],
+    "upright": [
+      "Le Pape est un philosophe et un chef spirituel. Cette lame indique que le consultant s'interroge sur le sens de la vie. Contrairement à la Grande Prêtresse, qui suggère de chercher les réponses en soi, le Pape incarne un chemin que d'autres ont suivi avant vous, par exemple une religion établie ou tout autre système de croyance, en particulier s'il implique un travail de groupe. Cette carte peut représenter un maître spirituel, un prêtre ou un thérapeute – une personne de confiance qui vous guide sur un sentier de découverte spécifique. Veillez à remettre en question ce que l'on vous dit plutôt que de marcher aveuglément dans les pas d'un autre ; évitez d'obéir juste pour plaire aux autres. Le Pape peut également indiquer que vous vous concentrez sur les besoins du groupe plutôt que sur ceux de l'individu."
+    ],
+    "reversed": "Quelqu'un que l'on vénère ou à qui l'on obéit peut être un hypocrite, colporter de fausses vérités, ou se prétendre plus savant qu'il ne l'est. Peut-être vous voilez-vous la face par respect pour cette personne ?",
+    "page": 29
+  },
+  {
+    "id": "majeur-06-les-amoureux",
+    "arcana": "majeur",
+    "suit": null,
+    "number": 6,
+    "roman": "VI",
+    "rank": null,
+    "name": "Les Amoureux",
+    "subtitle": "Union amoureuse et choix de vie",
+    "keywords": ["Attirance", "Harmonie", "Synergie", "Deux options", "Engagement"],
+    "upright": [
+      "La carte des Amoureux n'est pas nécessairement liée aux histoires d'amour. Elle indique parfois un choix à opérer entre deux options, deux objectifs qui font appel à des parts différentes de vous-même : le spirituel et le matériel, ou l'émotion et l'intellect. Cette lame peut signaler que vous avez trouvé votre âme sœur et que votre relation sera durable. Mais ce genre d'engagement nécessite de renoncer à certaines possibilités : en faisant votre choix, vous devrez tourner le dos à d'autres options. Selon cette carte, la décision qui se présente à vous est cruciale mais, si vous choisissez avec sagesse et intuition, vous êtes assuré de trouver le bonheur. Les Amoureux peuvent aussi évoquer le succès dans une situation où deux personnes (ou deux groupes) se rencontrent, que ce soit dans le domaine des affaires, de l'amitié ou de l'amour."
+    ],
+    "reversed": "L'indécision ou l'hésitation peuvent vous faire manquer des opportunités. Il peut y avoir un conflit au sein d'une relation, ou bien une tierce personne est entrée dans l'équation. Divorce ou séparation.",
+    "page": 31
+  },
+  {
+    "id": "majeur-07-le-chariot",
+    "arcana": "majeur",
+    "suit": null,
+    "number": 7,
+    "roman": "VII",
+    "rank": null,
+    "name": "Le Chariot",
+    "subtitle": "Une victoire chèrement gagnée",
+    "keywords": ["Victoire", "Progrès", "Triomphe", "Confiance", "Dynamisme"],
+    "upright": [
+      "Le Chariot célèbre la part de vous-même qui est forte et décidée à arriver à ses fins. Il symbolise la confiance en soi et la détermination, la volonté. Lorsque cette lame apparaît, elle indique que vous avez vaincu l'adversité, que vous en êtes sorti triomphant. Il peut s'agir d'une petite comme d'une grande victoire – peut-être avez-vous décroché une promotion que se disputaient âprement vos collègues, ou avez-vous réussi à arrêter de fumer après de nombreuses tentatives infructueuses. Quelle que soit la bataille, vous avez le sentiment de l'avoir emporté, et cette carte vous invite à apprécier les sentiments de satisfaction et de fierté qui en découlent. Dans une vision future, le Chariot évoque un succès prochain : vous avez (ou aurez) la bonne attitude."
+    ],
+    "reversed": "Le Chariot représente la force de caractère mais, inversé, il laisse entendre que vous êtes devenu arrogant et indifférent aux sentiments d'autrui ; la jubilation et l'agressivité ne sont pas dignes d'un véritable vainqueur.",
+    "page": 31
+  },
+  {
+    "id": "majeur-08-la-force",
+    "arcana": "majeur",
+    "suit": null,
+    "number": 8,
+    "roman": "VIII",
+    "rank": null,
+    "name": "La Force",
+    "subtitle": "Le courage de surmonter les obstacles",
+    "keywords": ["Force d'âme", "Équilibre mental", "Réalisation des compétences", "Volonté", "Succès"],
+    "upright": [
+      "Dans la vie, nous sommes tous confrontés à des difficultés, et le combat le plus ardu est généralement celui que nous menons contre nous-mêmes. La Force est un appel à rassembler le courage nécessaire pour canaliser la colère, la peur et le doute, mais elle est aussi l'assurance que vous avez le caractère qu'il faut pour triompher. C'est une carte providentielle, l'une des plus favorables des Arcanes majeurs ; elle apparaît souvent à un moment charnière de la vie, où les décisions prises peuvent avoir des conséquences considérables et positives. Elle indique que vous avez acquis sagesse et compréhension de soi, et que vous n'êtes plus à la merci de votre ego et de ses pulsions incontrôlées. Vous vous maîtrisez suffisamment pour utiliser votre pouvoir de manière intelligente et honorable, et vous pouvez désormais mettre à profit votre énergie et votre potentiel créatifs."
+    ],
+    "reversed": "Une perte de contrôle. Vos pulsions négatives prennent sans doute le dessus ; à l'envers, cette carte traduit une dépendance ou un trait de personnalité nocif. Elle dénote une perte de volonté, et un doute quant à la victoire. Vous aurez peut-être besoin d'une aide extérieure pour remporter cette bataille.",
+    "page": 33
+  },
+  {
+    "id": "majeur-09-l-ermite",
+    "arcana": "majeur",
+    "suit": null,
+    "number": 9,
+    "roman": "IX",
+    "rank": null,
+    "name": "L'Ermite",
+    "subtitle": "Prendre le temps de réfléchir",
+    "keywords": ["Éveil spirituel", "Solitude", "Réflexion", "Méditation", "Accomplissement personnel"],
+    "upright": [
+      "Tous les voyages spirituels nécessitent de se mettre, un temps, à l'écart des pressions et des tentations du monde matériel afin de se concentrer sur le cheminement intérieur. L'Ermite incarne ce sentiment de retrait et d'autosuffisance. Il est un archétype des mythes et histoires de toutes les civilisations. Lorsque l'Ermite apparaît dans un tirage, c'est un appel clair au ralentissement et à la simplification : il faut réfléchir calmement. La méditation et la prière sont des outils précieux pour définir votre orientation, mais cette lame peut aussi vous inviter à limiter vos engagements sociaux et professionnels afin de prendre du temps pour vous. Ce n'est pas le moment de marcher dans les pas d'un autre. Au contraire, tracez votre propre chemin, lentement et attentivement, en développant à chaque pas votre conscience de soi."
+    ],
+    "reversed": "Se retirer du monde peut être une stratégie de défense ou d'évitement, ou une façon de fuir les responsabilités. En vous coupant des autres et de leurs opinions, vous vous enfermez peut-être dans les illusions. Gardez l'esprit ouvert.",
+    "page": 33
+  },
+  {
+    "id": "majeur-10-la-roue-de-fortune",
+    "arcana": "majeur",
+    "suit": null,
+    "number": 10,
+    "roman": "X",
+    "rank": null,
+    "name": "La Roue de Fortune",
+    "subtitle": "Changements et revirements",
+    "keywords": ["Transition", "Changement soudain", "Cause et effet", "Hauts et bas", "Imprévisibilité"],
+    "upright": [
+      "Les bons moments comme les mauvais font partie de la vie. Si nous laissons les seuls facteurs externes guider nos émotions, nous serons constamment ballottés par les multiples vents que l'Univers souffle sur nous. La Roue de Fortune nous rappelle que les choses peuvent changer à tout moment et que nous devons maintenir un certain équilibre quoi qu'il arrive. Cette carte traite des aspects de la vie qui échappent à notre contrôle. Elle évoque souvent un coup de chance ou une rencontre fortuite et bénéfique. Mais nul ne peut prédire comment la Roue va tourner : des plans soigneusement élaborés ou des certitudes peuvent être bouleversés par un événement aléatoire. D'une manière ou d'une autre, ce changement a le potentiel de mener à une croissance nouvelle. Acceptez la nouvelle situation de bonne grâce et cherchez quelles leçons vous pouvez en tirer."
+    ],
+    "reversed": "Des obstacles inattendus surviennent : ce n'est pas le moment de se lancer dans une nouvelle aventure. Vous n'avez pas le contrôle des événements, et ne pouvez donc pas les tourner à votre avantage. Puisez dans votre force intérieure et affrontez la situation avec autant de stoïcisme que possible.",
+    "page": 35
+  },
+  {
+    "id": "majeur-11-la-justice",
+    "arcana": "majeur",
+    "suit": null,
+    "number": 11,
+    "roman": "XI",
+    "rank": null,
+    "name": "La Justice",
+    "subtitle": "Une issue équitable ou l'intégrité",
+    "keywords": ["Conséquences", "Équilibre", "Équité", "Arbitrage", "Ordre"],
+    "upright": [
+      "Sur cette carte, la balance de la Justice doit être équilibrée ; l'épée à double tranchant laisse entendre qu'un résultat peut avoir deux aspects opposés, ou qu'il peut y avoir des résultats à la fois négatifs et positifs. Cette lame est synonyme d'équité. Elle suggère que la bonne décision a été prise ou que la situation actuelle résulte de vos actions passées. Elle peut évoquer une décision judiciaire, mais il est tout aussi probable qu'elle apparaisse quand vous interrogez sur une attitude à adopter : elle vous incite à peser soigneusement les options et à prendre votre décision avec logique et équité. Dans le tarot, la Justice peut également être l'équivalent du karma – les mauvaises actions du passé peuvent ressurgir, ou un geste bienveillant de votre part peut être récompensé. La Justice vous incite à accepter vos responsabilités et à reconnaître vos erreurs passées."
+    ],
+    "reversed": "Une Justice inversée évoque des circonstances injustes. Mais s'insurger contre elles est inutile : parfois, contre toute attente, les choses ne se passent pas comme on le voudrait. Réagissez de manière calme et stoïque. Évitez de juger les autres, car vous ne connaissez pas tous les faits.",
+    "page": 35
+  },
+  {
+    "id": "majeur-12-le-pendu",
+    "arcana": "majeur",
+    "suit": null,
+    "number": 12,
+    "roman": "XII",
+    "rank": null,
+    "name": "Le Pendu",
+    "subtitle": "Un sacrifice librement consenti",
+    "keywords": ["Initiation", "Lâcher-prise", "Inconnu", "Perspicacité", "Changement de vie important"],
+    "upright": [
+      "Il est rare d'obtenir tout ce que l'on veut sans effort. Dans la plupart des mythes héroïques, le protagoniste doit traverser une série d'épreuves et de sacrifices qu'il subit en sachant que le jeu en vaut la chandelle. L'apparition du Pendu montre qu'une difficulté actuelle a son but et ses raisons. Parfois, le sacrifice est d'ordre matériel – renoncer à une carrière en ville pour aller vivre à la campagne ou faire du bénévolat à l'étranger, par exemple – mais il peut signifier que vous renoncez à une attitude ou à une croyance bien ancrée pour laisser entrer de nouvelles idées. Le lâcher-prise est douloureux et la vie ne sera plus la même mais, en fin de compte, les récompenses peuvent être immenses."
+    ],
+    "reversed": "Votre sacrifice est-il nécessaire, ou est-il motivé par un sens excessif du devoir ? Cette carte inversée évoque souvent un martyre inutile. Réfléchissez à ce qui vous empêche d'écouter vos propres besoins et désirs.",
+    "page": 37
+  },
+  {
+    "id": "majeur-13-la-mort",
+    "arcana": "majeur",
+    "suit": null,
+    "number": 13,
+    "roman": "XIII",
+    "rank": null,
+    "name": "La Mort",
+    "subtitle": "La fin d'une époque",
+    "keywords": ["Changement", "Transformation", "Désencombrement", "Acceptation", "Aller de l'avant"],
+    "upright": [
+      "Cette carte, bien que fort redoutée, évoque rarement la mort physique. Sa signification est métaphorique et concerne l'achèvement. Si une fin peut apporter un sentiment de perte et de chagrin, elle ouvre également la voie à un nouveau départ. La Mort dans le tarot doit donc être considérée comme une force dynamique et une opportunité de changement. La Mort suit le Pendu et suggère que ce qui a été perdu peut avoir été volontairement abandonné. Le niveau de douleur qu'engendre la fin peut dépendre de votre capacité à reconnaître la nécessité de celle-ci : lutter contre l'inévitable n'est jamais sage. Cette lame nous encourage à accepter ce qui ne peut être changé et à renoncer au passé (car le passé ne peut évidemment pas être changé). La vie ne peut rester statique, toutes les choses doivent avoir une fin."
+    ],
+    "reversed": "La peur de lâcher prise et le refus de tourner la page. Cette carte peut indiquer que vous avez peur de la mort physique mais, comme à l'endroit, elle évoque plus souvent le changement et votre attitude à l'égard de celui-ci.",
+    "page": 37
+  },
+  {
+    "id": "majeur-14-la-temperance",
+    "arcana": "majeur",
+    "suit": null,
+    "number": 14,
+    "roman": "XIV",
+    "rank": null,
+    "name": "La Tempérance",
+    "subtitle": "Équilibrer les énergies opposées",
+    "keywords": ["Compromis", "Harmonie", "Coopération", "Tolérance", "Adaptation"],
+    "upright": [
+      "Dans le tarot, la Tempérance se situe entre la Mort et le Diable, et l'harmonie émanant de cette carte offre répit et calme face à ces forces susceptibles de bouleverser une vie. L'image montre un liquide qui circule sans fin entre deux récipients ; il symbolise le flux sans entrave de l'énergie vitale qui existe dans un état d'équilibre perpétuel, sans s'installer dans un extrême ou un autre. Cette lame est un appel à la patience, à la recherche du juste milieu et à la coopération dans l'intérêt de tous. Elle peut mettre en lumière une attitude mature où les excès sont freinés et les émotions extrêmes, tempérées. Lorsqu'elle est tirée en même temps que la Justice, elle peut évoquer un jugement bienvenu : avec les Amoureux, elle peut révéler une communication fructueuse et la résolution d'un conflit à la satisfaction des deux parties."
+    ],
+    "reversed": "Vous êtes paralysé par l'indécision ou bien des opinions divergentes risquent de mener à la discorde. Les émotions sont incontrôlées et la volonté de coopération au sein d'un partenariat ou d'un groupe est faible. Prenez le temps de regarder en vous pour réévaluer la situation et prendre du recul.",
+    "page": 39
+  },
+  {
+    "id": "majeur-15-le-diable",
+    "arcana": "majeur",
+    "suit": null,
+    "number": 15,
+    "roman": "XV",
+    "rank": null,
+    "name": "Le Diable",
+    "subtitle": "Égoïsme débridé",
+    "keywords": ["Ambition", "Complaisance", "Excès", "Hédonisme", "Abus de pouvoir"],
+    "upright": [
+      "L'égoïsme, la luxure et la cupidité sont des instincts primaires représentés par la carte du Diable. Mais cette énergie débridée peut aussi être une force créatrice si nous savons l'exploiter. Le tarot nous apprend qu'il existe un diable en chacun de nous : il est puéril d'imputer à une force extérieure nos pulsions négatives. Au contraire, nous devons les accepter et les maîtriser. Le Diable invite à ne pas se laisser pervertir par une importance excessive accordée aux plaisirs physiques, ou à ne pas suivre ses propres désirs de manière nuisible pour soi-même ou les autres. Il peut évoquer une situation désagréable impliquant des jeux de pouvoir, des excès, des dettes ou une dépendance. Peut-être avez-vous fait de mauvais choix, ou êtes-vous dans l'ignorance des motivations d'une tierce personne : mettez fin à cette situation malsaine."
+    ],
+    "reversed": "Vous commencez à prendre conscience que des habitudes néfastes ou des choix égoïstes ont mené au malheur.",
+    "page": 39
+  },
+  {
+    "id": "majeur-16-la-tour",
+    "arcana": "majeur",
+    "suit": null,
+    "number": 16,
+    "roman": "XVI",
+    "rank": null,
+    "name": "La Tour",
+    "subtitle": "Un bouleversement qui annonce la renaissance",
+    "keywords": ["Chaos", "Perturbation", "Changement", "Destruction", "Libération"],
+    "upright": [
+      "Seul édifice du tarot, la Tour symbolise les bâtiments que nous construisons pour nous sentir en sécurité. Ils peuvent prendre une forme concrète, à l'instar de nos maisons, ou abstraite, comme les personnalités que nous adoptons dans le milieu professionnel ou en société ; ou encore, ils peuvent être émotionnels, comme dans les relations qui nous offrent une protection contre le monde extérieur. Cette lame, qui montre une tour frappée par la foudre, symbolise une catastrophe : éventuellement la fin d'un partenariat, un licenciement, ou une perte de confiance en soi. Bien que destructrice, la Tour est également porteuse d'opportunités car, une fois l'ancien édifice détruit, il y a de la place pour bâtir quelque chose de nouveau si vous êtes prêt à recommencer. Une meilleure façon de vivre se profile."
+    ],
+    "reversed": "Les événements désagréables qui se produisent sont la conséquence de vos propres actes, ou bien vous êtes dans le déni et essayez de retarder l'inévitable. Il est temps d'affronter la réalité.",
+    "page": 41
+  },
+  {
+    "id": "majeur-17-l-etoile",
+    "arcana": "majeur",
+    "suit": null,
+    "number": 17,
+    "roman": "XVII",
+    "rank": null,
+    "name": "L'Étoile",
+    "subtitle": "La promesse de jours meilleurs",
+    "keywords": ["Inspiration", "Idéalisme", "Guide", "Connaissance", "Amour spirituel"],
+    "upright": [
+      "L'Étoile est une carte spirituelle qui nous invite à nous tourner vers un avenir plus radieux. Elle symbolise la foi, que ce soit en nous-même, en une puissance supérieure ou en la valeur d'une nouvelle idée ou ambition. L'Étoile représente notre part d'innocence, celle qui chérit l'espoir alors même que tout semble perdu. Cette lame apparaît souvent pendant les périodes difficiles ; elle montre que le pire est passé et vous encourage à l'optimisme. Elle vous conseille d'être réceptif à l'aide qu'on peut désormais vous offrir, que ce soit celle de votre entourage ou de l'Univers en général. L'Étoile peut indiquer que vous êtes sur le point d'emprunter une voie qui vous mènera vers l'épanouissement spirituel ou créatif. Cependant, rappelez-vous que l'Étoile ne tient pas compte du côté terre à terre de la vie : vous allez devoir allier ce bel idéalisme avec les aspects pratiques de l'existence."
+    ],
+    "reversed": "L'Étoile inversée peut évoquer l'intérêt personnel ou une perte d'idéalisme : une idée ou une relation peut avoir perdu son attrait, et vous percevez maintenant des problèmes que vous ne voyiez pas auparavant.",
+    "page": 41
+  },
+  {
+    "id": "majeur-18-la-lune",
+    "arcana": "majeur",
+    "suit": null,
+    "number": 18,
+    "roman": "XVIII",
+    "rank": null,
+    "name": "La Lune",
+    "subtitle": "Imagination et émotions fluctuantes",
+    "keywords": ["Intuition", "Créativité", "Malentendus", "Inconfort", "Incertitude"],
+    "upright": [
+      "Dans le tarot, la Lune est liée au subconscient. Elle s'appuie sur la croyance ancienne selon laquelle le comportement humain est affecté par les mouvements de la Lune dans son cycle perpétuel. Dans un tirage, la Lune évoque souvent une période de confusion : nous ne pouvons pas sonder les profondeurs du subconscient ou comprendre pleinement ce vers quoi il nous oriente. La Lune peut apparaître lorsque nos rêves sont particulièrement évocateurs, ou quand on se sent attiré par la méditation, les activités artistiques, la divination, voire la psychothérapie, car toutes peuvent ouvrir la voie à une plus grande compréhension. Peut-être vous sentez-vous déstabilisé, émotif ou incertain de vos sentiments. Souvent, la meilleure option est d'accepter l'incertitude, d'explorer au mieux votre psyché et de reporter toute action décisive jusqu'à la prochaine étape du cycle lunaire."
+    ],
+    "reversed": "Une situation qui semble claire peut être une illusion, ou des motifs cachés peuvent être à l'œuvre. L'absence de clarté peut provoquer des difficultés, alors réfléchissez bien avant de parler et évitez les discussions futiles. Écoutez votre voix intérieure – quelqu'un est en train de vous tromper.",
+    "page": 43
+  },
+  {
+    "id": "majeur-19-le-soleil",
+    "arcana": "majeur",
+    "suit": null,
+    "number": 19,
+    "roman": "XIX",
+    "rank": null,
+    "name": "Le Soleil",
+    "subtitle": "Briller d'une énergie radieuse",
+    "keywords": ["Percée", "Dynamisme", "Bonne santé", "Liberté", "Réussite"],
+    "upright": [
+      "Le soleil est célébré dans les mythes et les contes du monde entier et de toutes les époques en reconnaissance de son rôle essentiel dans le maintien de la vie. Lorsque la carte du Soleil apparaît dans un tirage, vous savez que vous possédez la vitalité et l'enthousiasme nécessaires pour affronter ce qui vous attend, et il y a de fortes chances que l'aventure et la joie soient au rendez-vous. Le Soleil indique que c'est votre tour de briller et que les événements jouent en votre faveur. Il est possible qu'une promotion ou une autre bonne nouvelle vous attende, ou peut-être les autres sont-ils attirés par la lumière et l'énergie que vous dégagez en ce moment : c'est un moment merveilleux pour socialiser et s'amuser. Ne gâchez pas cette opportunité. Quand on se trouve au centre de l'Univers, les désirs deviennent réalisables et il faut saisir cette occasion."
+    ],
+    "reversed": "Lorsque le soleil brille trop fort, il peut être aveuglant. Veillez à ne pas vous montrer arrogant ou condescendant. Il est aussi possible que votre lumière s'estompe : les opportunités peuvent vous échapper, de même que la lumière du soleil pâlit quand il descend sous l'horizon.",
+    "page": 43
+  },
+  {
+    "id": "majeur-20-le-jugement",
+    "arcana": "majeur",
+    "suit": null,
+    "number": 20,
+    "roman": "XX",
+    "rank": null,
+    "name": "Le Jugement",
+    "subtitle": "Prendre des décisions cruciales",
+    "keywords": ["Fiabilité", "Décisions", "Pardon", "Responsabilité", "Confiance en soi"],
+    "upright": [
+      "La vie est pleine d'opportunités mais certaines décisions sont définitives et permanentes. Le Jugement porte sur ces choix. Ils peuvent concerner des événements majeurs de la vie comme des sujets mineurs mais, une fois qu'une position a été prise, impossible de revenir en arrière. Il peut être utile d'examiner les autres cartes du tirage pour déterminer quel domaine nécessite un jugement. Associée aux Amoureux, cette lame peut signifier que votre relation sera officialisée par un mariage ou de toute autre manière ; si elle est tirée avec le Pape, elle évoque un engagement envers votre foi ou vos croyances. Quelle que soit la situation, vous êtes prêt à faire le point sur vos capacités, à assumer vos défauts et à vous racheter si nécessaire. Quand cette carte apparaît, vous êtes assuré que votre jugement est clair, parfaitement équilibré entre intuition et logique."
+    ],
+    "reversed": "La crainte de prendre des décisions ou une confiance excessive dans l'opinion d'autrui peut vous faire passer à côté d'une opportunité.",
+    "page": 45
+  },
+  {
+    "id": "majeur-21-le-monde",
+    "arcana": "majeur",
+    "suit": null,
+    "number": 21,
+    "roman": "XXI",
+    "rank": null,
+    "name": "Le Monde",
+    "subtitle": "Achèvement ou complétude",
+    "keywords": ["Objectif atteint", "Accomplissement", "Efforts récompensés", "Fin d'un cycle", "Appartenance"],
+    "upright": [
+      "La dernière carte des Arcanes majeurs symbolise l'aboutissement, la conclusion heureuse d'un voyage ou la réalisation d'un objectif sur lequel on a longtemps travaillé. Le globe terrestre indique que la boucle est bouclée et rappelle, comme souvent dans le tarot, que, lorsqu'un voyage s'achève, un autre commence.",
+      "L'apparition de cette lame évoque un moment de votre vie où vous avez atteint la destination souhaitée et où vous pouvez vous arrêter pour l'apprécier. Il est temps de rendre la pareille à ceux qui vous ont aidé, ainsi qu'à ceux qui restent en arrière.",
+      "Vous avez peut-être acquis un sentiment nouveau de communauté, d'appartenance, qui peut s'exprimer par la gentillesse envers les autres ou à travers des œuvres de charité.",
+      "Cette carte peut également apparaître lorsqu'un long voyage à l'étranger est sur le point de commencer."
+    ],
+    "reversed": "Vous vous sentez au point mort, paralysé par la crainte de nouveaux horizons ou bien, après avoir atteint un objectif, vous stagnez ou êtes dans l'incertitude quant à la prochaine étape.",
+    "page": 45
+  },
+  {
+    "id": "batons-01-as",
+    "arcana": "mineur",
+    "suit": "batons",
+    "number": 1,
+    "roman": null,
+    "rank": "As",
+    "name": "As de Bâton",
+    "subtitle": null,
+    "keywords": ["Stimulus", "Percée", "Créativité"],
+    "upright": [
+      "C'est la carte des idées. L'As de Bâton signale une montée d'énergie créative susceptible de changer votre destin. Prêtez attention aux idées nouvelles, à l'inspiration soudaine, ou simplement à un sentiment d'agitation. C'est le début d'une nouvelle aventure.",
+      "Un héritage ou une prime inattendue peuvent faire avancer les choses."
+    ],
+    "reversed": "Le manque de motivation ou le sentiment d'être enfermé dans une case signifient que votre créativité est muselée, ou simplement que vous avez trop à faire. Marquer une pause peut être judicieux.",
+    "page": 49
+  },
+  {
+    "id": "batons-02-deux",
+    "arcana": "mineur",
+    "suit": "batons",
+    "number": 2,
+    "roman": null,
+    "rank": "Deux",
+    "name": "Deux de Bâton",
+    "subtitle": null,
+    "keywords": ["Effort", "Planification", "Préparation"],
+    "upright": [
+      "Un effort soutenu est nécessaire pour concrétiser une nouvelle idée. Croyez en votre potentiel et prenez des mesures audacieuses pour l'exploiter. Le monde est à vos pieds.",
+      "Vous devez prendre une décision : soit rester sur la même voie, soit emprunter une toute nouvelle direction.",
+      "Un partenariat prometteur est en vue."
+    ],
+    "reversed": "Soyez prudent. Vous n'avez pas encore défini de plans, et il peut y avoir un manque de communication. Une idée peut aboutir à un échec ou une déception.",
+    "page": 49
+  },
+  {
+    "id": "batons-03-trois",
+    "arcana": "mineur",
+    "suit": "batons",
+    "number": 3,
+    "roman": null,
+    "rank": "Trois",
+    "name": "Trois de Bâton",
+    "subtitle": null,
+    "keywords": ["Vision", "Nouveaux horizons", "Exploration"],
+    "upright": [
+      "Cette carte signifie que vos plans ont avancé ou qu'un objectif à court terme a été atteint. Cependant, envisagez également le long terme et acceptez les changements nécessaires.",
+      "Les voyages, les études et les nouvelles entreprises sont propices, et une aide ou un partenariat peuvent accélérer le processus."
+    ],
+    "reversed": "Des énergies sont dispersées ou gâchées, alors rassemblez vos forces et empruntez un chemin différent. Méfiez-vous de ceux qui vous proposent leur aide : ils risquent de vous nuire.",
+    "page": 50
+  },
+  {
+    "id": "batons-04-quatre",
+    "arcana": "mineur",
+    "suit": "batons",
+    "number": 4,
+    "roman": null,
+    "rank": "Quatre",
+    "name": "Quatre de Bâton",
+    "subtitle": null,
+    "keywords": ["Célébration", "Étape", "Réalisation"],
+    "upright": [
+      "Cette carte joyeuse symbolise la complétude : peut-être avez-vous achevé un projet professionnel, une œuvre d'art ou la rénovation de votre maison.",
+      "Le Quatre de Bâton évoque l'harmonie et le bonheur et, probablement, une nouvelle histoire d'amour ou un nouveau foyer. Les failles peuvent être guéries et les erreurs du passé oubliées. Vous entrez dans une période plus faste."
+    ],
+    "reversed": "Il vous faut faire davantage d'efforts pour atteindre le résultat souhaité. Il peut y avoir des conflits à la maison et de l'instabilité au travail ou dans une relation.",
+    "page": 50
+  },
+  {
+    "id": "batons-05-cinq",
+    "arcana": "mineur",
+    "suit": "batons",
+    "number": 5,
+    "roman": null,
+    "rank": "Cinq",
+    "name": "Cinq de Bâton",
+    "subtitle": null,
+    "keywords": ["Rivalité", "Compétition", "Conflits"],
+    "upright": [
+      "Le conflit est à l'ordre du jour, surtout dans le monde du travail. Ce n'est pas forcément négatif : la compétition peut vous pousser à faire de grandes choses, et le défi peut vous obliger à réfléchir, à remettre de l'ordre dans vos pensées. Mais cette lame incite à la prudence : et si tout le monde ne faisait que se livrer à d'inutiles jeux d'esprit ?"
+    ],
+    "reversed": "Les tensions ont peut-être pris fin mais vous devez désormais faire face à leurs conséquences. Des collaborateurs peu fiables peuvent manipuler la situation à leur avantage.",
+    "page": 51
+  },
+  {
+    "id": "batons-06-six",
+    "arcana": "mineur",
+    "suit": "batons",
+    "number": 6,
+    "roman": null,
+    "rank": "Six",
+    "name": "Six de Bâton",
+    "subtitle": null,
+    "keywords": ["Triomphe", "Récompense", "Éloges"],
+    "upright": [
+      "Cette carte symbolise la victoire après une période de dur labeur ou de difficultés. Vous pouvez espérer davantage qu'une satisfaction personnelle : la reconnaissance publique de vos réussites se profile – une promotion, l'attention des médias, un prix, peut-être un nouveau contrat. Profitez de ce moment ou prenez des vacances, car il vous faudra travailler dur pour conserver votre statut."
+    ],
+    "reversed": "Rappelez-vous que « l'orgueil précède la chute ». Ne vous réjouissez pas trop ouvertement de votre succès. La jalousie d'autrui peut, à terme, semer la discorde.",
+    "page": 51
+  },
+  {
+    "id": "batons-07-sept",
+    "arcana": "mineur",
+    "suit": "batons",
+    "number": 7,
+    "roman": null,
+    "rank": "Sept",
+    "name": "Sept de Bâton",
+    "subtitle": null,
+    "keywords": ["Protection de soi", "Opposition", "Épreuve"],
+    "upright": [
+      "Chaque succès est rapidement suivi d'un nouveau défi. Cette carte symbolise le statut, elle indique que vous avez atteint une position de prestige et de respect. Mais ceux qui ont l'avantage se heurtent toujours à une certaine opposition. Restez solide et consolidez votre succès avant d'aller de l'avant. Si vous voulez défendre un statut chèrement acquis, la confiance en soi est primordiale."
+    ],
+    "reversed": "Soyez prêt à faire face à une attitude négative ou à un véritable antagonisme. Restez ferme.",
+    "page": 52
+  },
+  {
+    "id": "batons-08-huit",
+    "arcana": "mineur",
+    "suit": "batons",
+    "number": 8,
+    "roman": null,
+    "rank": "Huit",
+    "name": "Huit de Bâton",
+    "subtitle": null,
+    "keywords": ["Mouvement", "Progrès", "Voyage"],
+    "upright": [
+      "Votre énergie créative est à son apogée, et tout va très vite. Les projets aboutissent très rapidement, les obstacles sont balayés. Des opportunités nouvelles et fascinantes se présentent et un voyage se profile. Assurez-vous de canaliser cette énergie plutôt que de la laisser s'éparpiller ou de la consacrer inutilement à des questions sans importance."
+    ],
+    "reversed": "Foncer tête baissée est source d'ennuis. Des retards et des perturbations surviennent. Faites preuve de patience.",
+    "page": 52
+  },
+  {
+    "id": "batons-09-neuf",
+    "arcana": "mineur",
+    "suit": "batons",
+    "number": 9,
+    "roman": null,
+    "rank": "Neuf",
+    "name": "Neuf de Bâton",
+    "subtitle": null,
+    "keywords": ["Contretemps", "Épreuve", "Résilience"],
+    "upright": [
+      "Un objectif que vous poursuivez depuis longtemps est à portée de main, mais il reste un dernier obstacle à surmonter. Cette carte vous conseille de puiser dans vos réserves intérieures et d'emmagasiner de l'énergie dans un ultime effort. Vous avez fait les bons choix. Pour l'emporter, vous devez maintenant vous montrer persévérant et garder confiance en vous."
+    ],
+    "reversed": "Vous faites face à des oppositions et il se peut que votre approche soit mauvaise ou que vos objectifs soient irréalistes. Le compromis peut être une solution.",
+    "page": 53
+  },
+  {
+    "id": "batons-10-dix",
+    "arcana": "mineur",
+    "suit": "batons",
+    "number": 10,
+    "roman": null,
+    "rank": "Dix",
+    "name": "Dix de Bâton",
+    "subtitle": null,
+    "keywords": ["Responsabilité", "Fardeau", "Conséquences"],
+    "upright": [
+      "Cette lame apparaît lorsque vous êtes épuisé mais vous sentez incapable de vous reposer parce que vous êtes sur le point d'atteindre un objectif. Il se peut aussi qu'un projet ait été couronné de succès mais vous ait chargé de nouvelles responsabilités qui s'avèrent lourdes à porter. Vous devez établir des priorités et déléguer."
+    ],
+    "reversed": "D'importants compromis doivent être faits, et tous vos objectifs ne seront pas atteints. Des tiers vous imposent un fardeau injuste ou vous font porter le chapeau pour des problèmes qui leur sont propres.",
+    "page": 53
+  },
+  {
+    "id": "batons-11-valet",
+    "arcana": "mineur",
+    "suit": "batons",
+    "number": 11,
+    "roman": null,
+    "rank": "Valet",
+    "name": "Valet de Bâton",
+    "subtitle": null,
+    "keywords": ["Potentiel", "Idées", "Nouveaux départs"],
+    "upright": [
+      "Le Valet de Bâton symbolise une personne jeune qui a des capacités mais pas encore de but précis. Cette lame peut vous inviter à entrevoir les premières lueurs d'une flamme créative – ou un sentiment d'insatisfaction – susceptible de vous lancer dans une nouvelle direction si vous l'entretenez. Elle peut signaler de bonnes nouvelles : une naissance, une idée digne d'intérêt ou un projet fascinant."
+    ],
+    "reversed": "La peur ou le manque d'ambition vous freinent. Une énergie créative non exprimée peut devenir néfaste.",
+    "page": 54
+  },
+  {
+    "id": "batons-12-cavalier",
+    "arcana": "mineur",
+    "suit": "batons",
+    "number": 12,
+    "roman": null,
+    "rank": "Cavalier",
+    "name": "Cavalier de Bâton",
+    "subtitle": null,
+    "keywords": ["Aventure", "Enthousiasme", "Nouvelle orientation"],
+    "upright": [
+      "Un homme impulsif, dynamique et ambitieux peut surgir, suscitant l'enthousiasme de son entourage. L'apparition de cette carte traduit souvent un besoin d'action. Elle peut signaler un déménagement, un voyage à l'étranger ou une nouvelle entreprise, autant de débouchés pour l'esprit d'aventure susceptible de bousculer votre vie."
+    ],
+    "reversed": "Ne vous laissez pas entraîner dans les drames ou les projets inconsidérés d'un tiers : réfléchissez aux conséquences de vos actions. Des obstacles ou des retards peuvent vous frustrer.",
+    "page": 54
+  },
+  {
+    "id": "batons-13-reine",
+    "arcana": "mineur",
+    "suit": "batons",
+    "number": 13,
+    "roman": null,
+    "rank": "Reine",
+    "name": "Reine de Bâton",
+    "subtitle": null,
+    "keywords": ["Intuition", "Chaleur", "Abondance"],
+    "upright": [
+      "La Reine représente une femme chaleureuse, généreuse et confiante qui peut influencer votre vie actuelle. Elle incarne les qualités féminines de loyauté et d'intuition. Il se peut que vous ayez besoin de ses conseils ou de son aide, ou de développer cette dimension de votre propre personnalité."
+    ],
+    "reversed": "Elle évoque une femme mûre susceptible d'être manipulatrice et vaniteuse. Sans doute souffrez-vous d'une perte de confiance en vous, ou bien vous êtes trop dépendant des autres. Gardez la foi.",
+    "page": 55
+  },
+  {
+    "id": "batons-14-roi",
+    "arcana": "mineur",
+    "suit": "batons",
+    "number": 14,
+    "roman": null,
+    "rank": "Roi",
+    "name": "Roi de Bâton",
+    "subtitle": null,
+    "keywords": ["Responsabilité", "Autorité", "Vision"],
+    "upright": [
+      "Cette lame évoque l'autorité. Elle indique l'apparition dans votre vie d'un homme fort et charismatique qui peut amorcer un changement. Ou encore, elle signale que vous avez besoin d'embrasser cette part de votre propre personne en relevant un défi qui se présente ou en faisant fructifier une idée."
+    ],
+    "reversed": "Un meneur arrogant peut compromettre le succès d'un projet ou d'une entreprise : soyez prêt. Demandez-vous si, dans votre quête de réussite, vous ne négligez pas les autres.",
+    "page": 55
+  },
+  {
+    "id": "deniers-01-as",
+    "arcana": "mineur",
+    "suit": "deniers",
+    "number": 1,
+    "roman": null,
+    "rank": "As",
+    "name": "As de Denier",
+    "subtitle": null,
+    "keywords": ["Confort", "Plaisir", "Abondance"],
+    "upright": [
+      "Les As des quatre suites indiquent un commencement. Dans celle des Deniers, qui représente la sécurité et le monde matériel, cette carte symbolise la prospérité. Vous disposez des moyens nécessaires pour atteindre un objectif, peut-être grâce à un don ou à un héritage.",
+      "Cette lame peut aussi signifier qu'une nouvelle entreprise pourrait rapporter des dividendes."
+    ],
+    "reversed": "L'argent ne fait pas votre bonheur, ou une richesse est en train d'être dilapidée. Une maladie est possible, ou bien vous êtes trop concentré sur les biens matériels.",
+    "page": 57
+  },
+  {
+    "id": "deniers-02-deux",
+    "arcana": "mineur",
+    "suit": "deniers",
+    "number": 2,
+    "roman": null,
+    "rank": "Deux",
+    "name": "Deux de Denier",
+    "subtitle": null,
+    "keywords": ["Adaptabilité", "Équilibre", "Dextérité"],
+    "upright": [
+      "Cette carte invite à la souplesse car vous avez des besoins contradictoires qui doivent être résolus. Elle vous conseille de garder toutes les options ouvertes, car vous ignorez encore quelle décision est la bonne. C'est le moment de mettre de l'ordre dans vos affaires afin de saisir les opportunités qui se présentent.",
+      "Un risque financier peut s'avérer fructueux."
+    ],
+    "reversed": "L'équilibre s'avère difficile à conserver, ou un événement passé jette une ombre sur le présent. Méfiez-vous des dépenses ou des responsabilités excessives.",
+    "page": 57
+  },
+  {
+    "id": "deniers-03-trois",
+    "arcana": "mineur",
+    "suit": "deniers",
+    "number": 3,
+    "roman": null,
+    "rank": "Trois",
+    "name": "Trois de Denier",
+    "subtitle": null,
+    "keywords": ["Reconnaissance", "Maîtrise", "Application"],
+    "upright": [
+      "Vous avez obtenu un certain succès. C'est agréable mais, en définitive, cela ne suffit pas à vous combler. Il vous faut continuer à travailler. Le travail d'équipe est recommandé, et l'aide peut venir d'un mentor ou d'un associé."
+    ],
+    "reversed": "Vous vous sentez sous-estimé, ce qui peut se refléter dans les gratifications financières perçues. Mais votre travail n'est pas d'une qualité suffisante, ou bien ne reçoit pas l'attention et les compétences requises.",
+    "page": 58
+  },
+  {
+    "id": "deniers-04-quatre",
+    "arcana": "mineur",
+    "suit": "deniers",
+    "number": 4,
+    "roman": null,
+    "rank": "Quatre",
+    "name": "Quatre de Denier",
+    "subtitle": null,
+    "keywords": ["Succès matériel", "Stabilité", "Satisfaction"],
+    "upright": [
+      "Vos efforts passés vous ont assuré un certain niveau de sécurité financière et de statut social dont vous tirez un sentiment de fierté et de bonheur et qui vous offre une base solide sur laquelle construire. Cependant, évitez de trop vous accrocher à ce que vous possédez, car cette attitude peut entraver vos progrès."
+    ],
+    "reversed": "Une forme d'avarice vous empêche d'aller de l'avant dans une relation, un projet ou la vie en général.",
+    "page": 58
+  },
+  {
+    "id": "deniers-05-cinq",
+    "arcana": "mineur",
+    "suit": "deniers",
+    "number": 5,
+    "roman": null,
+    "rank": "Cinq",
+    "name": "Cinq de Denier",
+    "subtitle": null,
+    "keywords": ["Pénurie", "Dettes", "Perte de statut"],
+    "upright": [
+      "Cette carte signale une période de difficultés financières qui peut vous conduire à douter de vous. Par honte, vous risquez de vous isoler ou d'être évincé par des personnes qui vous jugent. Cette lame nous rappelle que le bonheur ne dépend pas des biens matériels et que, si nous apprenons de nos erreurs, nous n'avons pas lutté en vain."
+    ],
+    "reversed": "Vous devrez peut-être mettre votre orgueil de côté en acceptant l'aide d'une tierce personne. Une période de difficultés et de dettes est sur le point de prendre fin. Des failles peuvent être comblées.",
+    "page": 59
+  },
+  {
+    "id": "deniers-06-six",
+    "arcana": "mineur",
+    "suit": "deniers",
+    "number": 6,
+    "roman": null,
+    "rank": "Six",
+    "name": "Six de Denier",
+    "subtitle": null,
+    "keywords": ["Donner et prendre", "Équilibre", "Harmonie"],
+    "upright": [
+      "Vous retrouvez la foi après une période difficile. La coopération et le travail d'équipe profitent à tous dans les affaires et les relations personnelles. Vous obtenez des réussites matérielles mais, conscient de ce que peuvent éprouver les démunis, vous devez rester généreux envers les autres."
+    ],
+    "reversed": "Il existe un déséquilibre : vous donnez trop ou trop peu, ou bien vos cadeaux sont soumis à conditions. L'inégalité financière est source de rancœur.",
+    "page": 59
+  },
+  {
+    "id": "deniers-07-sept",
+    "arcana": "mineur",
+    "suit": "deniers",
+    "number": 7,
+    "roman": null,
+    "rank": "Sept",
+    "name": "Sept de Denier",
+    "subtitle": null,
+    "keywords": ["Récompense", "Élévation", "Détermination"],
+    "upright": [
+      "Un travail acharné est récompensé. C'est une excellente carte pour qui travaille dans le monde de la création : le talent commence à porter ses fruits. Mais, parfois, nos objectifs ne reflètent pas nos passions intérieures, aussi cette lame invite-t-elle à s'impliquer dans la réalisation de ses rêves. Sans richesse intérieure, l'abondance matérielle n'a guère de valeur."
+    ],
+    "reversed": "Vous êtes angoissé à l'idée que votre dur labeur soit inutile. Parfois, tout ce qu'on peut faire, c'est travailler avec assiduité dans l'espoir d'une récolte abondante.",
+    "page": 60
+  },
+  {
+    "id": "deniers-08-huit",
+    "arcana": "mineur",
+    "suit": "deniers",
+    "number": 8,
+    "roman": null,
+    "rank": "Huit",
+    "name": "Huit de Denier",
+    "subtitle": null,
+    "keywords": ["Assiduité", "Savoir-faire", "Discipline"],
+    "upright": [
+      "Signalant souvent une période de travail intense, cette carte montre que vous avez obtenu des réussites mais qu'il faut maintenant vous impliquer davantage pour maîtriser votre métier. Des sacrifices personnels peuvent être nécessaires. Toutes les formes d'apprentissage ou de formation sont favorables."
+    ],
+    "reversed": "Vous ne faites pas assez d'efforts ou n'avez pas les compétences nécessaires pour atteindre votre objectif. Vous dépendez peut-être trop des autres et ne faites pas votre part du travail.",
+    "page": 60
+  },
+  {
+    "id": "deniers-09-neuf",
+    "arcana": "mineur",
+    "suit": "deniers",
+    "number": 9,
+    "roman": null,
+    "rank": "Neuf",
+    "name": "Neuf de Denier",
+    "subtitle": null,
+    "keywords": ["Richesse", "Luxe", "Sécurité financière"],
+    "upright": [
+      "Sur le plan matériel, cette carte indique que pour vous, tout est rose : vous vivez dans l'abondance, vos objectifs sont réalistes, les affaires vous sont favorables et vous êtes en bonne santé. Mais rappelez-vous que « l'argent ne fait pas le bonheur » : faire de la richesse votre unique objectif peut aboutir à la pauvreté spirituelle ou émotionnelle."
+    ],
+    "reversed": "Vos plans ne se sont pas concrétisés. Vous sacrifiez peut-être trop de choses à l'enrichissement financier. Un mode de vie déséquilibré peut mettre en danger votre santé.",
+    "page": 61
+  },
+  {
+    "id": "deniers-10-dix",
+    "arcana": "mineur",
+    "suit": "deniers",
+    "number": 10,
+    "roman": null,
+    "rank": "Dix",
+    "name": "Dix de Denier",
+    "subtitle": null,
+    "keywords": ["Prospérité", "Partage", "Famille"],
+    "upright": [
+      "Cette carte parle d'abondance : vous disposez de tout ce dont vous avez besoin. Les lames portant le numéro dix sont liées à l'accomplissement. Confortablement établi dans votre travail, vous récoltez des avantages matériels. Vous pouvez commencer à faire profiter les autres de vos richesses et de vos réussites. La famille (et l'argent de cette famille) est fondamentale."
+    ],
+    "reversed": "Conservez ce que vous avez gagné : ce n'est pas le moment de prendre des risques inconsidérés. Pensez à votre foyer et à votre famille et assurez-vous qu'ils sont en sécurité.",
+    "page": 61
+  },
+  {
+    "id": "deniers-11-valet",
+    "arcana": "mineur",
+    "suit": "deniers",
+    "number": 11,
+    "roman": null,
+    "rank": "Valet",
+    "name": "Valet de Denier",
+    "subtitle": null,
+    "keywords": ["Apprentissage", "Enthousiasme", "Intérêts"],
+    "upright": [
+      "Une personne enthousiaste et idéaliste – ce peut être un étudiant ou quelqu'un de passionné – a de l'énergie à dépenser mais n'a pas établi de plan clair. Lorsque cette carte apparaît, elle peut vous signaler la possibilité d'emprunter une voie nouvelle, mais n'oubliez pas de tenir compte des aspects pratiques."
+    ],
+    "reversed": "Cette lame peut symboliser une personne rêveuse et ignorante des réalités de la vie, ou indiquer un excès d'intérêts et une attitude dispersée : concentrez vos énergies.",
+    "page": 62
+  },
+  {
+    "id": "deniers-12-cavalier",
+    "arcana": "mineur",
+    "suit": "deniers",
+    "number": 12,
+    "roman": null,
+    "rank": "Cavalier",
+    "name": "Cavalier de Denier",
+    "subtitle": null,
+    "keywords": ["Stabilité", "Fiabilité", "Zèle"],
+    "upright": [
+      "Cette carte représente un jeune homme fiable, qui travaille dur et suit fidèlement ses plans, sans prendre de raccourcis. Il se montre attentif et compatissant, en particulier envers les animaux. Il peut avoir une place importante dans votre vie, ou indiquer qu'un projet doit être mené à bien même s'il n'est guère passionnant."
+    ],
+    "reversed": "Les méthodes bien rodées fonctionnent, mais une approche plus imaginative peut être nécessaire. Une personne obstinée ou passive-agressive pourrait entraver vos efforts.",
+    "page": 62
+  },
+  {
+    "id": "deniers-13-reine",
+    "arcana": "mineur",
+    "suit": "deniers",
+    "number": 13,
+    "roman": null,
+    "rank": "Reine",
+    "name": "Reine de Denier",
+    "subtitle": null,
+    "keywords": ["Pragmatisme", "Soin", "Opulence"],
+    "upright": [
+      "La Reine de Denier est une femme maternelle et sociable qui offre des solutions pratiques et s'intéresse à l'art. Elle est financièrement aisée, ce qui lui permet d'être généreuse envers ceux qu'elle aime. Comme toutes les figures, cette lame peut signifier qu'une personne entre dans votre vie ou que ses qualités se manifestent en vous."
+    ],
+    "reversed": "Cette carte peut signaler que l'on fuit les responsabilités. Une femme paresseuse ou manipulatrice est à l'origine de conflits.",
+    "page": 63
+  },
+  {
+    "id": "deniers-14-roi",
+    "arcana": "mineur",
+    "suit": "deniers",
+    "number": 14,
+    "roman": null,
+    "rank": "Roi",
+    "name": "Roi de Denier",
+    "subtitle": null,
+    "keywords": ["Affaires", "Mentor", "Sensualité"],
+    "upright": [
+      "Un homme d'affaires prospère apparaît. Expert en finances et en négociations, il est motivé par l'enrichissement plutôt que par des projets créatifs. Il peut être un mentor ou un conseiller utile, ou vous inciter à vous intéresser aux aspects matériels de l'existence. Cette carte vous invite à apprécier les plaisirs physiques et matériels de la vie."
+    ],
+    "reversed": "Un individu motivé par l'argent peut se montrer faible et amoral, et faire passer l'argent avant les relations et l'honneur. Soyez prudent.",
+    "page": 63
+  },
+  {
+    "id": "epees-01-as",
+    "arcana": "mineur",
+    "suit": "epees",
+    "number": 1,
+    "roman": null,
+    "rank": "As",
+    "name": "As d'Épée",
+    "subtitle": null,
+    "keywords": ["Idée", "Vision", "Clarté d'esprit"],
+    "upright": [
+      "L'As évoque une épiphanie : une réflexion innovante ou une nouvelle idée créative. Celle-ci a le potentiel de modifier votre existence, mais elle peut aussi créer des conflits avec votre entourage. Ne vous découragez pas pour autant : le succès finira par arriver. La suite des Épées est liée à la justice, et cette nouvelle idée pourrait bien avoir pour but d'aider les autres, peut-être dans un sens juridique."
+    ],
+    "reversed": "Les conflits avec les autres vous empêchent de réfléchir correctement. Acceptez l'aide qu'on vous offre et restez positif.",
+    "page": 65
+  },
+  {
+    "id": "epees-02-deux",
+    "arcana": "mineur",
+    "suit": "epees",
+    "number": 2,
+    "roman": null,
+    "rank": "Deux",
+    "name": "Deux d'Épée",
+    "subtitle": null,
+    "keywords": ["Tension", "Statu quo", "Impasse"],
+    "upright": [
+      "Un état d'équilibre précaire. De l'extérieur, tout peut paraître stable, mais cet équilibre ne peut durer. Il y a un refus de prendre parti. Pourtant, les perturbations sont inévitables, et des solutions doivent être trouvées. Si votre instinct ne vous dicte pas la conduite à tenir, demandez conseil, peut-être à un thérapeute. Si vous en faites trop pour les autres, votre santé peut être menacée."
+    ],
+    "reversed": "Les événements évoluent rapidement, et cela vous déconcerte. Évitez de faire des promesses qui vous engagent.",
+    "page": 65
+  },
+  {
+    "id": "epees-03-trois",
+    "arcana": "mineur",
+    "suit": "epees",
+    "number": 3,
+    "roman": null,
+    "rank": "Trois",
+    "name": "Trois d'Épée",
+    "subtitle": null,
+    "keywords": ["Chagrin", "Rejet", "Séparation"],
+    "upright": [
+      "C'est une carte douloureuse qui peut indiquer une rupture ou un divorce ; l'animosité et l'agressivité verbale sont possibles. C'est le moment d'exprimer votre chagrin afin que la guérison puisse commencer. Les machinations d'une tierce personne peuvent aggraver le conflit ; un amant peut vous avoir été infidèle. À long terme, la douleur vous rendra plus forte."
+    ],
+    "reversed": "Vous avez traversé le pire. Le pardon est possible, même si les événements ne peuvent être effacés.",
+    "page": 66
+  },
+  {
+    "id": "epees-04-quatre",
+    "arcana": "mineur",
+    "suit": "epees",
+    "number": 4,
+    "roman": null,
+    "rank": "Quatre",
+    "name": "Quatre d'Épée",
+    "subtitle": null,
+    "keywords": ["Tranquillité", "Consolidation", "Pause"],
+    "upright": [
+      "Cette carte signale le stress et l'anxiété survenant après une période de changement. Il est irréaliste de s'attendre à un progrès continu : la stabilité est nécessaire. Vous devez maintenant vous retirer afin de recharger vos batteries, intégrer ce qui a déjà été accompli et le consolider. Prenez soin de votre santé et renouez avec votre famille et vos amis de longue date."
+    ],
+    "reversed": "L'épuisement total. Si vous n'y prenez garde, un problème de santé pourrait devenir chronique. Vous avez ignoré les conseils de vos proches. Concentrez-vous sur votre guérison.",
+    "page": 66
+  },
+  {
+    "id": "epees-05-cinq",
+    "arcana": "mineur",
+    "suit": "epees",
+    "number": 5,
+    "roman": null,
+    "rank": "Cinq",
+    "name": "Cinq d'Épée",
+    "subtitle": null,
+    "keywords": ["Surcharge mentale", "Contrainte", "Retrait"],
+    "upright": [
+      "Cette carte signale que vous avez été impliqué dans un conflit qui vous a occasionné une perte. Les lames portant le numéro cinq sont associées à la perturbation. Dans cette suite liée à l'esprit, le conflit en question a été déclenché par un sens exagéré de votre valeur ou de vos capacités. Une lutte de pouvoir peut être en cours, ou bien vous avez entrepris une tâche trop importante."
+    ],
+    "reversed": "La défaite vous a laissé un sentiment de meurtrissure et d'anxiété. Pessimisme ou pensée négative.",
+    "page": 67
+  },
+  {
+    "id": "epees-06-six",
+    "arcana": "mineur",
+    "suit": "epees",
+    "number": 6,
+    "roman": null,
+    "rank": "Six",
+    "name": "Six d'Épée",
+    "subtitle": null,
+    "keywords": ["Progression", "Voyage", "Solution"],
+    "upright": [
+      "Cette carte évoque le mouvement : un voyage physique, un revirement mental ou le franchissement d'un obstacle. Le changement survient après une période d'agitation : vous avez atteint un lieu plus calme, bien qu'il ne s'agisse sans doute pas encore d'un havre de bonheur. Le Six d'Épées peut annoncer une visite de l'étranger, un conseil utile, ou la communication d'une idée originale."
+    ],
+    "reversed": "Une idée trop complexe pour que vous l'acceptiez. Frustration ou blocages. Des retards dans un voyage.",
+    "page": 67
+  },
+  {
+    "id": "epees-07-sept",
+    "arcana": "mineur",
+    "suit": "epees",
+    "number": 7,
+    "roman": null,
+    "rank": "Sept",
+    "name": "Sept d'Épée",
+    "subtitle": null,
+    "keywords": ["Diplomatie", "Tact", "Observation"],
+    "upright": [
+      "Sachez qu'une approche directe est vouée à l'échec et qu'il est nécessaire de présenter vos idées avec tact et malice, même si cela vous semble hypocrite. La dynamique de groupe est infructueuse parce que vous êtes en désaccord avec la majorité. Pour le moment, prenez du recul et observez attentivement vos opposants avant d'envisager la meilleure façon d'atteindre vos objectifs."
+    ],
+    "reversed": "Isolement. Vous essayez peut-être de manipuler ou de duper les autres pour obtenir un accord. Même si votre objectif est atteint, il y aura des conséquences négatives.",
+    "page": 68
+  },
+  {
+    "id": "epees-08-huit",
+    "arcana": "mineur",
+    "suit": "epees",
+    "number": 8,
+    "roman": null,
+    "rank": "Huit",
+    "name": "Huit d'Épée",
+    "subtitle": null,
+    "keywords": ["Choix complexes", "Dilemme", "Piège"],
+    "upright": [
+      "Vous devez faire un choix mais chaque option présente des difficultés. Cette situation résulte généralement du fait qu'on a omis d'agir, par peur ou en raison d'un sentiment de loyauté déplacé. Il se peut qu'une relation soit arrivée à son terme mais qu'elle persiste parce que la solitude vous effraie. Le Huit vous rappelle que vous êtes libre d'agir mais avec honnêteté et stoïcisme."
+    ],
+    "reversed": "Vous êtes paralysé par l'indécision ou enfermé dans une situation inconfortable. Auto-isolement.",
+    "page": 68
+  },
+  {
+    "id": "epees-09-neuf",
+    "arcana": "mineur",
+    "suit": "epees",
+    "number": 9,
+    "roman": null,
+    "rank": "Neuf",
+    "name": "Neuf d'Épée",
+    "subtitle": null,
+    "keywords": ["Chagrin", "Négativité", "Conséquences"],
+    "upright": [
+      "Cette carte révèle une prise de conscience désagréable : vos choix vous ont mené à une situation douloureuse. Le Neuf est associé à l'anxiété et au désespoir, il peut évoquer une maladie liée à une action passée. Ou encore, il peut symboliser le chagrin résultant de la rupture d'une relation importante, provoquée par la mort, la trahison ou la séparation."
+    ],
+    "reversed": "Un sentiment d'impuissance vous mène à réprimer des émotions douloureuses, mais celles-ci doivent être libérées pour que la guérison puisse commencer.",
+    "page": 69
+  },
+  {
+    "id": "epees-10-dix",
+    "arcana": "mineur",
+    "suit": "epees",
+    "number": 10,
+    "roman": null,
+    "rank": "Dix",
+    "name": "Dix d'Épée",
+    "subtitle": null,
+    "keywords": ["Dépression", "Désespoir", "Désolation"],
+    "upright": [
+      "C'est la carte des échecs. Vous sentez qu'il est impossible de descendre plus bas ou d'en supporter davantage. Mais quand on touche le fond, il y a toujours de l'espoir, et la seule issue possible se trouve au-dessus de vous. Parfois, les moments les plus sombres sont ceux qui nous en apprennent le plus. Vous avez peut-être atteint une étape dont vous tirerez la plus grande leçon de votre vie."
+    ],
+    "reversed": "Un retournement de situation s'annonce, mais il y a encore beaucoup de travail à faire. Une faille peut être comblée.",
+    "page": 69
+  },
+  {
+    "id": "epees-11-valet",
+    "arcana": "mineur",
+    "suit": "epees",
+    "number": 11,
+    "roman": null,
+    "rank": "Valet",
+    "name": "Valet d'Épée",
+    "subtitle": null,
+    "keywords": ["Communication", "Idées", "Enthousiasme"],
+    "upright": [
+      "Les enfants sont des explorateurs nés : ils cherchent à donner un sens au monde et remettent en question ce qu'ils voient. C'est cette curiosité qu'incarne le Valet. Cette lame peut représenter une personne réelle ou évoquer un désir d'étudier, d'apprendre, ou d'emprunter une nouvelle direction. Vous allez peut-être recevoir des nouvelles surprenantes, ou découvrir des secrets."
+    ],
+    "reversed": "Une personne jeune et versatile provoque des frictions. Il peut y avoir des bavardages stériles ou des querelles stupides. Surveillez vos arrières.",
+    "page": 70
+  },
+  {
+    "id": "epees-12-cavalier",
+    "arcana": "mineur",
+    "suit": "epees",
+    "number": 12,
+    "roman": null,
+    "rank": "Cavalier",
+    "name": "Cavalier d'Épée",
+    "subtitle": null,
+    "keywords": ["Action", "Détermination", "Changement"],
+    "upright": [
+      "Grâce à son esprit vif, le Cavalier d'Épée obtient le dernier mot et force le changement. Intrépide et véloce, il symbolise la part de vous-même qui souhaite faire avancer les choses. C'est une personne dynamique dont les idées nouvelles élargissent vos horizons. Cette lame évoque également la volonté de bousculer ce qui est en place, de voyager et de réussir."
+    ],
+    "reversed": "Une personne impatiente profite de vous ou s'attribue le mérite d'idées qui ne sont pas les siennes. Des décisions risquées sont en cours.",
+    "page": 70
+  },
+  {
+    "id": "epees-13-reine",
+    "arcana": "mineur",
+    "suit": "epees",
+    "number": 13,
+    "roman": null,
+    "rank": "Reine",
+    "name": "Reine d'Épée",
+    "subtitle": null,
+    "keywords": ["Sagesse", "Conseil", "Prise de décisions"],
+    "upright": [
+      "La Reine d'Épée évoque une femme vive d'esprit, ambitieuse, loyale et habitée de grands idéaux. C'est la carte de la veuve : elle peut désigner une personne qui a perdu son partenaire ou qui s'est concentrée sur son travail au détriment de l'amour et de l'amitié. Cette lame peut représenter une femme qui vous aide dans votre carrière, ou elle peut vous inciter à chercher en vous les qualités de la Reine."
+    ],
+    "reversed": "Elle évoque une femme devenue amère après une grande douleur ; évitez de vous confier à une telle personne ou de compter sur elle.",
+    "page": 71
+  },
+  {
+    "id": "epees-14-roi",
+    "arcana": "mineur",
+    "suit": "epees",
+    "number": 14,
+    "roman": null,
+    "rank": "Roi",
+    "name": "Roi d'Épée",
+    "subtitle": null,
+    "keywords": ["Action", "Détermination", "Changement"],
+    "upright": [
+      "Un personnage d'autorité, fin stratège et doté d'un sens moral prononcé, pourrait entrer dans votre vie. Cette carte peut également représenter votre propre besoin de planification et d'action logique dans l'objectif d'opérer un changement ou d'obtenir un avantage. Le Roi d'Épée peut aussi évoquer des décisions judiciaires, des plans d'activités solides, ou les conseils avisés d'un mentor."
+    ],
+    "reversed": "Elle symbolise un homme très critique, qui peut porter des jugements sévères et parfois blessants. Un manque d'empathie.",
+    "page": 71
+  },
+  {
+    "id": "coupes-01-as",
+    "arcana": "mineur",
+    "suit": "coupes",
+    "number": 1,
+    "roman": null,
+    "rank": "As",
+    "name": "As de Coupe",
+    "subtitle": null,
+    "keywords": ["Flot d'amour", "Connexion", "Sociabilité"],
+    "upright": [
+      "Cette carte symbolise un nouveau départ. C'est une lame qui invite à « être » plutôt que « faire ». Elle évoque l'afflux d'émotions précédant une histoire d'amour ou annonçant une nouvelle étape dans une relation. Elle peut aussi indiquer une période de socialisation fructueuse ou un élan de compassion ou de pardon. Les Coupes étant associées au foyer, elles peuvent annoncer d'heureuses nouvelles sur le plan domestique."
+    ],
+    "reversed": "La superficialité ou l'égocentrisme menacent une relation. Déception ou désillusion.",
+    "page": 73
+  },
+  {
+    "id": "coupes-02-deux",
+    "arcana": "mineur",
+    "suit": "coupes",
+    "number": 2,
+    "roman": null,
+    "rank": "Deux",
+    "name": "Deux de Coupe",
+    "subtitle": null,
+    "keywords": ["Couple", "Union", "Attirance"],
+    "upright": [
+      "Cette carte liée au couple annonce souvent le début d'une histoire d'amour, mais elle peut aussi évoquer une amitié d'importance, une relation d'affaires naissante ou la réconciliation après une période de séparation. Chaque partenaire se retrouve sur un pied d'égalité, en harmonie, et respecte les besoins de l'autre dans une union parfaitement équilibrée."
+    ],
+    "reversed": "Des disputes ou des difficultés relationnelles issues d'intérêts opposés : un partenaire peut essayer de dominer l'autre. Une rupture ou un divorce.",
+    "page": 73
+  },
+  {
+    "id": "coupes-03-trois",
+    "arcana": "mineur",
+    "suit": "coupes",
+    "number": 3,
+    "roman": null,
+    "rank": "Trois",
+    "name": "Trois de Coupe",
+    "subtitle": null,
+    "keywords": ["Célébration", "Communauté", "Accomplissement"],
+    "upright": [
+      "Un résultat a été atteint sur le plan émotionnel et suscite des sentiments de joie intense. Vous avez peut-être franchi une étape importante dans une relation, un enfant est né, ou bien vous faites partie d'un groupe dans lequel vous vous sentez accepté et aimé. Réjouissez-vous et profitez, mais n'oubliez pas qu'il s'agit d'une simple étape dans un voyage plus long."
+    ],
+    "reversed": "Les besoins de l'individu sont noyés dans ceux du groupe. Vous vous concentrez trop sur le plaisir et vous oubliez de préparer l'avenir.",
+    "page": 74
+  },
+  {
+    "id": "coupes-04-quatre",
+    "arcana": "mineur",
+    "suit": "coupes",
+    "number": 4,
+    "roman": null,
+    "rank": "Quatre",
+    "name": "Quatre de Coupe",
+    "subtitle": null,
+    "keywords": ["Ennui", "Insatisfaction", "Déception"],
+    "upright": [
+      "Une relation ne vous satisfait ou ne vous intéresse plus, ou bien vous vous sentez déprimé et trop concentré sur vos propres émotions. Un revirement s'impose, un vent de changement qui dissipera le brouillard environnant. Bonne nouvelle : le marasme actuel peut amorcer une période de réévaluation qui vous orientera dans une nouvelle direction."
+    ],
+    "reversed": "Prenez garde à l'apathie. Si vous vous concentrez trop sur vous-même, vous risquez de laisser passer des opportunités et des propositions d'aide.",
+    "page": 74
+  },
+  {
+    "id": "coupes-05-cinq",
+    "arcana": "mineur",
+    "suit": "coupes",
+    "number": 5,
+    "roman": null,
+    "rank": "Cinq",
+    "name": "Cinq de Coupe",
+    "subtitle": null,
+    "keywords": ["Combat", "Tournant", "Regret"],
+    "upright": [
+      "Une carte difficile, qui suggère que quelque chose a été perdu ou qu'une mauvaise action a été commise. Vous devez faire amende honorable du mieux que vous pouvez. Il vous faut tirer des leçons de vos expériences avant de pouvoir aller de l'avant. Renoncez aux regrets et faites face à la réalité présente."
+    ],
+    "reversed": "Vous avez du mal à accepter une perte. Pessimisme et auto-apitoiement vous empêchent d'avancer.",
+    "page": 75
+  },
+  {
+    "id": "coupes-06-six",
+    "arcana": "mineur",
+    "suit": "coupes",
+    "number": 6,
+    "roman": null,
+    "rank": "Six",
+    "name": "Six de Coupe",
+    "subtitle": null,
+    "keywords": ["Réunion", "Rétablissement", "Nostalgie"],
+    "upright": [
+      "Les événements positifs signalés par cette carte proviennent du passé : une amitié ancienne peut avoir été ravivée, un amour d'adolescence est réapparu ou vous êtes retourné dans votre ville natale. Cette lame peut également symboliser le plaisir que l'on prend en s'adonnant à des activités enfantines ou en passant du temps avec des enfants."
+    ],
+    "reversed": "Méfiez-vous de la nostalgie et évitez de vous éparpiller dans des activités et avec des personnes qui ne correspondent plus à vos besoins.",
+    "page": 75
+  },
+  {
+    "id": "coupes-07-sept",
+    "arcana": "mineur",
+    "suit": "coupes",
+    "number": 7,
+    "roman": null,
+    "rank": "Sept",
+    "name": "Sept de Coupe",
+    "subtitle": null,
+    "keywords": ["Rêve", "Tentation", "Possibilités"],
+    "upright": [
+      "Vous êtes dans une période de possibilités multiples : des opportunités passionnantes pourraient vous mener à un plus grand bonheur. Peut-être est-ce une nouvelle histoire d'amour, des projets créatifs ou de nouvelles voies spirituelles à explorer ? Mais quelle direction devez-vous prendre ? Regardez en vous et choisissez judicieusement avant de vous lancer."
+    ],
+    "reversed": "Vous essayez de jongler avec trop de projets, ou vous vous bercez d'illusions ; un objectif convoité vous décevra.",
+    "page": 76
+  },
+  {
+    "id": "coupes-08-huit",
+    "arcana": "mineur",
+    "suit": "coupes",
+    "number": 8,
+    "roman": null,
+    "rank": "Huit",
+    "name": "Huit de Coupe",
+    "subtitle": null,
+    "keywords": ["Lâcher-prise", "Transition", "Nouvelle orientation"],
+    "upright": [
+      "Le Huit n'est pas une carte agréable. Elle indique que vous êtes conscient de la nécessité d'un changement mais que vous ne savez pas vraiment comment vous y prendre pour y parvenir. C'est peut-être la fin d'une histoire d'amour ou d'amitié, ou les besoins des autres vous pèsent trop. La meilleure décision peut consister à vous éloigner, même si cela implique que vous renonciez à ce qui a été accompli."
+    ],
+    "reversed": "Les difficultés sont inhérentes à toute relation ; vous avez besoin de plus de temps pour prendre une décision.",
+    "page": 76
+  },
+  {
+    "id": "coupes-09-neuf",
+    "arcana": "mineur",
+    "suit": "coupes",
+    "number": 9,
+    "roman": null,
+    "rank": "Neuf",
+    "name": "Neuf de Coupe",
+    "subtitle": null,
+    "keywords": ["Gains matériels", "Vœux exaucés", "Accomplissement"],
+    "upright": [
+      "Cette carte faste signifie que tout va bien, et qu'un désir cher a été comblé. Vous traversez une période de générosité et de bien-être ; vous êtes en bonne santé et éprouvez un sentiment de confort et d'accomplissement. Profitez des bienfaits qui vous ont été accordés et veillez à manifester de la gratitude."
+    ],
+    "reversed": "La satisfaction et l'abondance peuvent mener à la complaisance et à la cupidité ; gardez le sens de la mesure. Ne donnez pas l'impression de vous vanter de votre chance.",
+    "page": 77
+  },
+  {
+    "id": "coupes-10-dix",
+    "arcana": "mineur",
+    "suit": "coupes",
+    "number": 10,
+    "roman": null,
+    "rank": "Dix",
+    "name": "Dix de Coupe",
+    "subtitle": null,
+    "keywords": ["Harmonie", "Amour et famille", "Stabilité"],
+    "upright": [
+      "Cette carte évoque un dénouement heureux, le moment où tout va pour le mieux, où règnent l'amour, la paix et l'harmonie. La solidarité prévaut et personne ne manque à l'appel. Vous avez atteint une stabilité durable et obtenu un engagement sincère. La période est propice au mariage, à l'agrandissement de la famille ou au début d'une relation importante."
+    ],
+    "reversed": "Une trahison ou une querelle menacent le bonheur de la famille, du groupe ou du couple.",
+    "page": 77
+  },
+  {
+    "id": "coupes-11-valet",
+    "arcana": "mineur",
+    "suit": "coupes",
+    "number": 11,
+    "roman": null,
+    "rank": "Valet",
+    "name": "Valet de Coupe",
+    "subtitle": null,
+    "keywords": ["Inspiration", "Renouveau", "Guérison"],
+    "upright": [
+      "Le Valet de Coupe souligne l'importance dans votre vie d'une personne jeune, émotive, naïve et idéaliste, ou peut signifier que vous avez besoin de nourrir votre propre liberté d'esprit. Peut-être avez-vous retrouvé la capacité de faire confiance après une blessure, ou bien vous profitez de l'excitation d'une histoire d'amour. Les rêves peuvent vous apporter des informations ou des nouvelles heureuses."
+    ],
+    "reversed": "Peut-être faites-vous abstraction de vos rêves de crainte d'être blessé. Soyez courageux.",
+    "page": 78
+  },
+  {
+    "id": "coupes-12-cavalier",
+    "arcana": "mineur",
+    "suit": "coupes",
+    "number": 12,
+    "roman": null,
+    "rank": "Cavalier",
+    "name": "Cavalier de Coupe",
+    "subtitle": null,
+    "keywords": ["Passion", "Excitation", "Abandon"],
+    "upright": [
+      "Les cavaliers sont souvent vecteurs de changements, et celui-ci symbolise les premiers frissons d'une histoire d'amour. Il peut vous représenter, ou votre partenaire, ou bien figurer la passion grisante qui vous anime et qui vous est parfois nécessaire pour exploiter au mieux votre vie émotionnelle. Cette lame peut également signaler que vous allez recevoir une proposition ou une invitation."
+    ],
+    "reversed": "Une passion ou un intérêt dévorant vous causent du tort ; un homme charismatique se révèle fourbe.",
+    "page": 78
+  },
+  {
+    "id": "coupes-13-reine",
+    "arcana": "mineur",
+    "suit": "coupes",
+    "number": 13,
+    "roman": null,
+    "rank": "Reine",
+    "name": "Reine de Coupe",
+    "subtitle": null,
+    "keywords": ["Émotion", "Intelligence", "Dévotion"],
+    "upright": [
+      "La Reine de Coupe est une femme aimante, séduisante et sensible. Cette lame peut indiquer qu'une telle femme joue un rôle essentiel dans votre vie, ou souligner la nécessité d'explorer votre vie intérieure et d'accueillir vos vérités émotionnelles. Elle représente également l'amour inconditionnel d'une mère et le besoin d'une plus grande acceptation de soi, ou de liberté artistique."
+    ],
+    "reversed": "Une femme que vous admirez ne vous apporte pas le soutien souhaité ; l'intérêt personnel d'une tierce personne peut vous nuire.",
+    "page": 79
+  },
+  {
+    "id": "coupes-14-roi",
+    "arcana": "mineur",
+    "suit": "coupes",
+    "number": 14,
+    "roman": null,
+    "rank": "Roi",
+    "name": "Roi de Coupe",
+    "subtitle": null,
+    "keywords": ["Sécurité émotionnelle", "Mentor", "Soutien"],
+    "upright": [
+      "Un homme aimant vous offre le regard bienveillant et le soutien indéfectible qui vous permettent de vous épanouir sur le plan émotionnel ou créatif : un thérapeute, un guide spirituel ou un mécène, par exemple. Cette carte peut également vous inviter à trouver toutes ces qualités en vous afin de rassembler la confiance nécessaire à l'accomplissement de votre destinée."
+    ],
+    "reversed": "Une personne incapable de faire confiance à autrui cherche à prendre le contrôle et à dominer les autres. Gardez-vous de l'hypocrisie ou de la duplicité.",
+    "page": 79
+  }
+]

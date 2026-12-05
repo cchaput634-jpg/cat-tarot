@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle inner gold ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#66C9B07A"
+        android:strokeWidth="1.2"
+        android:pathData="M54,24 A30,30 0 1,1 53.99,24 Z" />
+
+    <!-- Central 8-pointed celestial star from the tarot deck -->
+    <path
+        android:fillColor="#C9B07A"
+        android:pathData="M54,28 L58.2,44.2 L71.4,36.6 L63.8,49.8 L80,54 L63.8,58.2 L71.4,71.4 L58.2,63.8 L54,80 L49.8,63.8 L36.6,71.4 L44.2,58.2 L28,54 L44.2,49.8 L36.6,36.6 L49.8,44.2 Z" />
+
+    <!-- Small inner diamond highlight -->
+    <path
+        android:fillColor="#121116"
+        android:pathData="M54,49.5 L58.5,54 L54,58.5 L49.5,54 Z" />
+
+    <!-- Tiny orbital dots -->
+    <path
+        android:fillColor="#E4CFA0"
+        android:pathData="M54,22 A2,2 0 1,1 53.99,22 Z" />
+    <path
+        android:fillColor="#E4CFA0"
+        android:pathData="M54,84 A2,2 0 1,1 53.99,84 Z" />
+</vector>
