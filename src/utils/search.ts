@@ -1,4 +1,4 @@
-import type { FilterKey, TarotCard } from '../types';
+import type { DraconiqueCard, FilterKey, LumineusesCard, TarotCard } from '../types';
 
 export function normalizeText(input: string): string {
   return input
@@ -48,13 +48,13 @@ function buildCardSearchMeta(card: TarotCard) {
   const nameNorm = normalizeText(card.name);
   const subtitleNorm = card.subtitle ? normalizeText(card.subtitle) : '';
   const keywordsNorm = card.keywords.map(normalizeText).join(' ');
-  const bodyNorm = normalizeText(
-    [...card.upright, card.reversed].join(' ')
-  );
+  const bodyNorm = normalizeText([...card.upright, card.reversed].join(' '));
 
   const aliasParts: string[] = [
     String(card.number),
-    card.arcana === 'majeur' ? 'arcane majeur majeure majeurs majeures' : 'arcane mineur mineure mineurs mineures',
+    card.arcana === 'majeur'
+      ? 'arcane majeur majeure majeurs majeures'
+      : 'arcane mineur mineure mineurs mineures',
   ];
 
   if (card.roman) {
@@ -151,4 +151,114 @@ export function getShortBadge(card: TarotCard): string {
     default:
       return String(card.number);
   }
+}
+
+// Search for L'Oracle des Lumineuses
+const lumCache = new WeakMap<
+  LumineusesCard,
+  { nameNorm: string; numStr: string; formuleNorm: string; bodyNorm: string }
+>();
+
+function getLumMeta(card: LumineusesCard) {
+  let cached = lumCache.get(card);
+  if (!cached) {
+    cached = {
+      nameNorm: normalizeText(card.name),
+      numStr: String(card.number),
+      formuleNorm: normalizeText(card.formule),
+      bodyNorm: normalizeText(
+        [...card.intro, ...card.force, ...card.faceCachee, ...card.equilibre].join(' ')
+      ),
+    };
+    lumCache.set(card, cached);
+  }
+  return cached;
+}
+
+export function searchLumineusesCards(
+  cards: LumineusesCard[],
+  rawQuery: string
+): LumineusesCard[] {
+  const query = normalizeText(rawQuery);
+  if (!query) return cards;
+
+  const tokens = query.split(' ').filter(Boolean);
+  const scored: Array<{ card: LumineusesCard; score: number }> = [];
+
+  for (const card of cards) {
+    const meta = getLumMeta(card);
+    const all = `${meta.numStr} ${meta.nameNorm} ${meta.formuleNorm} ${meta.bodyNorm}`;
+    if (!tokens.every((t) => all.includes(t))) continue;
+
+    let score = 0;
+    if (meta.numStr === query || meta.nameNorm === query) score += 200;
+    else if (meta.nameNorm.startsWith(query)) score += 120;
+    else if (meta.nameNorm.includes(query)) score += 90;
+
+    for (const t of tokens) {
+      if (meta.numStr === t) score += 80;
+      else if (meta.nameNorm.includes(t)) score += 45;
+      else if (meta.formuleNorm.includes(t)) score += 20;
+      else if (meta.bodyNorm.includes(t)) score += 5;
+    }
+
+    scored.push({ card, score });
+  }
+
+  scored.sort((a, b) => b.score - a.score);
+  return scored.map((s) => s.card);
+}
+
+// Search for L'Oracle Draconique
+const draCache = new WeakMap<
+  DraconiqueCard,
+  { nameNorm: string; keywordsNorm: string; runeNorm: string; bodyNorm: string }
+>();
+
+function getDraMeta(card: DraconiqueCard) {
+  let cached = draCache.get(card);
+  if (!cached) {
+    cached = {
+      nameNorm: normalizeText(card.name),
+      keywordsNorm: card.keywords.map(normalizeText).join(' '),
+      runeNorm: normalizeText(`${card.runeName ?? ''} ${card.runeMeaning}`),
+      bodyNorm: normalizeText(`${card.message} ${card.reversed}`),
+    };
+    draCache.set(card, cached);
+  }
+  return cached;
+}
+
+export function searchDraconiqueCards(
+  cards: DraconiqueCard[],
+  rawQuery: string
+): DraconiqueCard[] {
+  const query = normalizeText(rawQuery);
+  if (!query) return cards;
+
+  const tokens = query.split(' ').filter(Boolean);
+  const scored: Array<{ card: DraconiqueCard; score: number }> = [];
+
+  for (const card of cards) {
+    const meta = getDraMeta(card);
+    const all = `${card.number} ${meta.nameNorm} ${meta.keywordsNorm} ${meta.runeNorm} ${meta.bodyNorm}`;
+    if (!tokens.every((t) => all.includes(t))) continue;
+
+    let score = 0;
+    if (meta.nameNorm === query) score += 200;
+    else if (meta.nameNorm.startsWith(query)) score += 120;
+    else if (meta.nameNorm.includes(query)) score += 90;
+
+    for (const t of tokens) {
+      if (meta.nameNorm.includes(t)) score += 45;
+      else if (meta.runeNorm.includes(t)) score += 35;
+      else if (meta.keywordsNorm.includes(t)) score += 28;
+      else if (meta.bodyNorm.includes(t)) score += 6;
+    }
+
+    scored.push({ card, score });
+  }
+
+  scored.sort((a, b) => b.score - a.score);
+  return scored.map((s) => s.card);
 }

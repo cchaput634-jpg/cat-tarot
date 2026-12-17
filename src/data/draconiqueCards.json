@@ -1,0 +1,324 @@
+[
+  {
+    "id": "dra-1-le-mont-saint-michel",
+    "number": 1,
+    "name": "Le Mont-Saint-Michel",
+    "keywords": [
+      "faculté d’adaptation",
+      "opacité",
+      "danger"
+    ],
+    "message": "concentre-toi sur toi-même, tu es le plus à même de te préparer aux épreuves futures.",
+    "runeName": "Algiz",
+    "runeMeaning": "Protection, instinct, sanctuaire, défense, bouclier, instinct de survie",
+    "reversed": "vulnérabilité, faiblesse non reconnue, sacrifice, danger"
+  },
+  {
+    "id": "dra-2-la-tarasque-du-rhone",
+    "number": 2,
+    "name": "La Tarasque du Rhône",
+    "keywords": [
+      "bouleversement",
+      "brutalité",
+      "patience"
+    ],
+    "message": "n’aie pas peur du chaos, la vie t’emporte, ça peut être tumultueux mais patience, c’est pour le mieux.",
+    "runeName": "Nauthiz",
+    "runeMeaning": "Contrainte, résistance, épreuve, détresse, patience",
+    "reversed": "peur du chaos provoqué par le changement, suivre un chemin plat par sécurité"
+  },
+  {
+    "id": "dra-3-l-hydre-de-lerne",
+    "number": 3,
+    "name": "L’Hydre de Lerne",
+    "keywords": [
+      "combat",
+      "dépouillement",
+      "apprentissage"
+    ],
+    "message": "ta dualité interne te freine dans ton évolution, tu dois choisir et agir pour sortir du trou.",
+    "runeName": "Eihwaz",
+    "runeMeaning": "Défense, transformation, force du destin, persévérance",
+    "reversed": "regarde au fond de toi ce que tu as peur de voir, tu te dois d’être neutre et lucide"
+  },
+  {
+    "id": "dra-4-le-leviathan",
+    "number": 4,
+    "name": "Le Léviathan",
+    "keywords": [
+      "passé incompris",
+      "schémas limitants",
+      "force de changement"
+    ],
+    "message": "ose sortir de ta carapace, tu as le droit d’être vulnérable, ton passé t’a forgé.",
+    "runeName": "Othala",
+    "runeMeaning": "Héritage, foyer, biens ancestraux, valeurs, séparation nécessaire",
+    "reversed": "manque de fondation, préjugés, besoin de base solide"
+  },
+  {
+    "id": "dra-5-le-muirdris",
+    "number": 5,
+    "name": "Le Muirdris",
+    "keywords": [
+      "immobilité",
+      "patience",
+      "observation"
+    ],
+    "message": "besoin d’un temps de réflexion, lucidité et intériorisation sont de mise.",
+    "runeName": "Isa",
+    "runeMeaning": "Glace, arrêt, blocage, attente, suspension, introspection forcée",
+    "reversed": "action trop rapide, besoin de réflexion, forme de fuite"
+  },
+  {
+    "id": "dra-6-le-lezard",
+    "number": 6,
+    "name": "Le Lézard",
+    "keywords": [
+      "vision",
+      "lumière",
+      "dons"
+    ],
+    "message": "tu dois persévérer, la lumière n’est pas loin, tu dois faire confiance en tes talents futurs.",
+    "runeName": "Ingwaz",
+    "runeMeaning": "Achèvement, incubation, potentiel, fin d’une phase, fertilité masculine",
+    "reversed": "ouvre ton esprit aux rêves, ne reste pas la proie de tes conflits intérieurs."
+  },
+  {
+    "id": "dra-7-nidhogg",
+    "number": 7,
+    "name": "Nidhögg",
+    "keywords": [
+      "désordre",
+      "recentrage",
+      "quête de l’essentiel"
+    ],
+    "message": "comprends ta force, ne la laisse pas contrôler ta vie, il y a une manière plus optimisée de l’utiliser.",
+    "runeName": "Hagalaz",
+    "runeMeaning": "Catastrophe, perturbation subite, force incontrôlable, crise",
+    "reversed": "tu as besoin de t’éloigner de ta base trop confortable, besoin de force et de folie"
+  },
+  {
+    "id": "dra-8-python",
+    "number": 8,
+    "name": "Python",
+    "keywords": [
+      "médiumnité",
+      "intuition",
+      "introspection"
+    ],
+    "message": "suis ton intuition, fais-toi confiance et ose, mais n’oublie pas de garder la tête froide.",
+    "runeName": "Perthro",
+    "runeMeaning": "Mystère, secret, initiation, révélation de l’inconnu",
+    "reversed": "prends le temps de réfléchir, tu vas peut-être trop vite. Prends le temps, la confusion est présente et l’inconnu fait peur."
+  },
+  {
+    "id": "dra-9-les-chemins-de-compostelle",
+    "number": 9,
+    "name": "Les chemins de Compostelle",
+    "keywords": [
+      "élévation",
+      "lâcher-prise",
+      "dépouillement"
+    ],
+    "message": "tu as longtemps été retenu par la peur, aujourd’hui tu oses et aides ainsi au changement qui mène à l’élévation.",
+    "runeName": "Ehwaz",
+    "runeMeaning": "Mouvement, transport, confiance, travail d’équipe, progrès, cheval",
+    "reversed": "stagnation, méfiance, incapacité à bouger, voyage interrompu"
+  },
+  {
+    "id": "dra-10-esculape",
+    "number": 10,
+    "name": "Esculape",
+    "keywords": [
+      "dons thérapeutiques",
+      "transformation",
+      "pouvoir"
+    ],
+    "message": "tu es en période de changements internes, c’est une période de doute mais tu as toutes les clés en main pour réussir.",
+    "runeName": "Laguz",
+    "runeMeaning": "Eau, flux, intuition, émotions, inconscient, vie, imagination, rêve, nettoyage, dons",
+    "reversed": "peur, blocage, changement, égoïsme, perte d’énergie, fuite de la réalité"
+  },
+  {
+    "id": "dra-11-dreki",
+    "number": 11,
+    "name": "Dreki",
+    "keywords": [
+      "nature initiatrice",
+      "protection",
+      "ancrage"
+    ],
+    "message": "ta force et ta vitalité sont puissantes, des changements positifs arrivent, tu es droit(e) et prêt(e) à exploiter ton potentiel latent.",
+    "runeName": "Uruz",
+    "runeMeaning": "Force, santé, vitalité, changement positif, courage, désir, instinct, potentiel inexploité",
+    "reversed": "faiblesse, manque de volonté, opportunités manquées, incapacité à s’adapter, force mal dirigée."
+  },
+  {
+    "id": "dra-12-siegfried-et-le-dragon-fafnir",
+    "number": 12,
+    "name": "Siegfried et le dragon Fafnir",
+    "keywords": [
+      "acharnement",
+      "violence",
+      "combat"
+    ],
+    "message": "vous menez un combat qui pourrait être victorieux, mais à quel prix ?",
+    "runeName": null,
+    "runeMeaning": "justice, victoire, courage, sacrifice personnel, autorité, analyse logique",
+    "reversed": "perte d’énergie, injustice, échec, blocage, sacrifice vain"
+  },
+  {
+    "id": "dra-13-jormungandr",
+    "number": 13,
+    "name": "Jörmungandr",
+    "keywords": [
+      "chaos",
+      "acceptation du changement",
+      "force"
+    ],
+    "message": "tu as la force de faire bouger les choses, il est temps d’agir, le changement est le début de quelque chose de mieux même s’il peut être chaotique.",
+    "runeName": "Thurisaz",
+    "runeMeaning": "Protection, force destructrice, conflit, défense, régénération, besoin d’agir avec prudence, force brute",
+    "reversed": "tu te sens vulnérable mais ne vois pas le réel danger, tu dois te poser des questions : vaut-il mieux rester près d’un danger connu, ou se battre ?"
+  },
+  {
+    "id": "dra-14-le-basilic",
+    "number": 14,
+    "name": "Le Basilic",
+    "keywords": [
+      "courage",
+      "confiance en soi",
+      "victoire"
+    ],
+    "message": "tu es lancé, rien ne t’arrête, tu atteins tes objectifs en un temps record mais attention à ne pas avoir des œillères et à rater quelque chose sur le chemin.",
+    "runeName": "Sowilo",
+    "runeMeaning": "Soleil, énergie vitale, succès, clarté, honneur, objectifs atteints",
+    "reversed": "attention à ne pas aller trop vite, soit le chemin est bâclé, soit il y a un élément crucial que tu ne vois pas (ou n’as pas)."
+  },
+  {
+    "id": "dra-15-la-salamandre",
+    "number": 15,
+    "name": "La Salamandre",
+    "keywords": [
+      "régénérescence",
+      "projet",
+      "perdition"
+    ],
+    "message": "ton feu intérieur est un brasier, tu es lancé dans la création, le renouveau et ça te fait du bien, attention cependant à ne pas te perdre dedans.",
+    "runeName": "Kenaz",
+    "runeMeaning": "Lumière, connaissance, inspiration, passion, feu intérieur, nouvelle idée",
+    "reversed": "tout autour de toi manque de clarté, tu es sur la fin d’une phase, ta muse te fuit et tu as l’impression d’être dans l’ombre."
+  },
+  {
+    "id": "dra-16-le-dragon-gallois",
+    "number": 16,
+    "name": "Le Dragon gallois",
+    "keywords": [
+      "aide des dieux",
+      "force externe",
+      "guidance"
+    ],
+    "message": "sois toi ou un membre de ton entourage par rapport à toi, fais preuve de sagesse, la vérité est dite, suis les bénédictions des conseils.",
+    "runeName": "Ansuz",
+    "runeMeaning": "Sagesse, communication, messages, apprentissage, vérités, bénédiction, conseil",
+    "reversed": "attention aux tromperies et aux manipulations, parfois il y a aussi juste un malentendu ou un échec de communication, mais prends garde aux conseils non fiables."
+  },
+  {
+    "id": "dra-17-la-libellule",
+    "number": 17,
+    "name": "La Libellule",
+    "keywords": [
+      "mouvement",
+      "métamorphose",
+      "liberté"
+    ],
+    "message": "tu es en pleine évolution, tu suis ton chemin, ta propre quête, tu entames un long voyage spirituel ou physique.",
+    "runeName": "Raido",
+    "runeMeaning": "Voyage, chemin, évolution, mouvement, rythme, quête personnelle, réunions, voyage intérieur/extérieur",
+    "reversed": "tu suis la mauvaise direction, ton évolution a pris du retard et tu es dans une crise interne, tu es frustré de la stagnation forcée, perte de contrôle"
+  },
+  {
+    "id": "dra-18-les-gargouilles",
+    "number": 18,
+    "name": "Les Gargouilles",
+    "keywords": [
+      "extériorisation",
+      "courage",
+      "échange"
+    ],
+    "message": "c’est un temps à la création de nouveaux liens ou au renfort des anciens, un échange, cadeau va venir consolider tout ça.",
+    "runeName": "Gebo",
+    "runeMeaning": "Don, partenariat, échange, relation équilibrée, générosité, unions sacrées, cadeaux",
+    "reversed": "tu es tellement ouvert que tu en oublies que dans une relation il doit y avoir un équilibre, prends le temps de réfléchir."
+  },
+  {
+    "id": "dra-19-les-tempestaires",
+    "number": 19,
+    "name": "Les Tempestaires",
+    "keywords": [
+      "lâcher-prise",
+      "cycle",
+      "graine"
+    ],
+    "message": "il est temps de récolter les fruits de tes efforts, ta patience et ton investissement vont être récompensés.",
+    "runeName": "Jera",
+    "runeMeaning": "Récolte, cycle, temps, récompense des efforts, succès progressif, année fertile, justice divine",
+    "reversed": "ne reste pas sur le quai de la gare, tu n’es pas seul, ni abandonné, persévère, la roue va finir par tourner."
+  },
+  {
+    "id": "dra-20-ladon",
+    "number": 20,
+    "name": "Ladon",
+    "keywords": [
+      "fin d’un cycle",
+      "fidélité",
+      "ténacité"
+    ],
+    "message": "la pluie a enfin cessé, tout va changer et de beaux jours sont à prévoir, pour quelque chose de nouveau.",
+    "runeName": "Dagaz",
+    "runeMeaning": "Jour, éveil, percée, transformation radicale, espoir, clarté soudaine, réussite d’un nouveau départ",
+    "reversed": "vous êtes bloqué par un manque de volonté, la seule personne qui peut vous aider c’est vous, il est temps d’agir pour votre bien."
+  },
+  {
+    "id": "dra-21-melusine",
+    "number": 21,
+    "name": "Mélusine",
+    "keywords": [
+      "naissance",
+      "construction",
+      "spiritualité"
+    ],
+    "message": "la naissance de quelque chose de nouveau dans un cadre proche (famille), il est l’heure de la guérison et de laisser la place à l’amour.",
+    "runeName": "Berkano",
+    "runeMeaning": "Croissance, fertilité, renaissance, famille, nouveau départ, guérison, amour maternel, développement",
+    "reversed": "des problèmes dans l’entourage semblent peser et provoquer une anxiété qui mène à la stagnation, peut aussi parler de stérilité."
+  },
+  {
+    "id": "dra-22-le-quetzalcoatl",
+    "number": 22,
+    "name": "Le Quetzalcoatl",
+    "keywords": [
+      "abondance",
+      "réussite",
+      "partage"
+    ],
+    "message": "le don aux autres, l’échange te permet d’atteindre un état émotionnel positif, tu es en harmonie avec autrui mais aussi toi-même.",
+    "runeName": null,
+    "runeMeaning": "joie, harmonie, félicité, succès, contentement, paix intérieure, communauté, réalisation",
+    "reversed": "il y a une souffrance, des disputes, l’harmonie est absente et laisse place au chaos, les bons moments sont éclipsés, la joie semble bloquée."
+  },
+  {
+    "id": "dra-23-l-ouroboros",
+    "number": 23,
+    "name": "L’Ouroboros",
+    "keywords": [
+      "vie et mort",
+      "destinée",
+      "sacré"
+    ],
+    "message": "c’est la carte du possible, ton destin t’attend, va dans cet inconnu pour révéler ce dont tu es capable.",
+    "runeName": "Wyrd",
+    "runeMeaning": "Destin, l’inconnu, potentiel pur, besoin d’accepter le destin",
+    "reversed": "tu fuis volontairement ton destin, tu t’épuises à lutter contre le courant mais il finira par t’emporter."
+  }
+]
