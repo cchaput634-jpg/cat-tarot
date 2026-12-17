@@ -2,7 +2,7 @@ import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
   appId: 'com.tarotchats.grimoire',
-  appName: 'Tarot des Chats',
+  appName: 'Grimoire Oracles',
   webDir: 'dist',
   android: {
     backgroundColor: '#131217',

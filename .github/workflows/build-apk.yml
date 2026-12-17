@@ -43,11 +43,11 @@ jobs:
       - name: Prepare APK artifact
         run: |
           mkdir -p release
-          cp android/app/build/outputs/apk/debug/app-debug.apk release/Tarot-des-Chats.apk
+          cp android/app/build/outputs/apk/debug/app-debug.apk release/Grimoire-Tarot-Oracles-v2.apk
 
-      - name: Upload Tarot-des-Chats.apk
+      - name: Upload Grimoire-Tarot-Oracles-v2.apk
         uses: actions/upload-artifact@v4
         with:
-          name: Tarot-des-Chats-APK
-          path: release/Tarot-des-Chats.apk
+          name: Grimoire-Tarot-Oracles-v2-APK
+          path: release/Grimoire-Tarot-Oracles-v2.apk
           retention-days: 90
